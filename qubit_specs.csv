@@ -1,0 +1,1001 @@
+qubit_id,technology,t1_us,t2_us,gate_fidelity,connectivity,manufacturer,year,operating_temp_mk,error_correction
+QBT539303,Photonic,59.58,56.67,0.98362,Grid,PsiQuantum,2018,10.1,Bosonic
+QBT512803,Superconducting,58.21,45.41,0.98638,Grid,Microsoft,2023,11.3,None
+QBT621403,Topological,398.32,169.71,0.96682,Tree,Atom Computing,2023,18.8,Steane Code
+QBT197372,Spin Qubit,396.62,299.71,0.96136,Heavy-Hex,Quantinuum,2021,16.1,LDPC
+QBT307534,Neutral Atom,462.14,51.57,0.95114,Grid,PsiQuantum,2023,16.6,LDPC
+QBT257911,Trapped Ion,416.52,278.99,0.97589,Heavy-Hex,Alice & Bob,2021,12.5,Color Code
+QBT824642,Neutral Atom,123.05,183.3,0.96952,Grid,PsiQuantum,2026,12.0,Bosonic
+QBT279173,Spin Qubit,226.98,228.29,0.9579,Tree,Quantinuum,2018,12.8,Repetition Code
+QBT298482,Neutral Atom,380.7,114.3,0.97451,Linear,Microsoft,2023,10.2,Color Code
+QBT635217,Photonic,467.15,155.35,0.99864,Ring,Atom Computing,2018,16.7,LDPC
+QBT311200,Photonic,98.13,138.89,0.954,All-to-All,Quantinuum,2025,12.4,None
+QBT995921,Neutral Atom,139.19,136.14,0.98637,All-to-All,IBM,2019,12.2,LDPC
+QBT640415,Photonic,261.32,252.72,0.95617,Ring,Rigetti,2018,19.1,None
+QBT711253,Trapped Ion,131.22,198.67,0.95421,Ring,Microsoft,2022,17.6,Toric Code
+QBT818073,Spin Qubit,474.39,296.53,0.97597,Heavy-Hex,PsiQuantum,2020,11.5,Bacon-Shor
+QBT724606,Trapped Ion,290.92,200.67,0.98426,Linear,Alice & Bob,2023,12.5,Surface Code
+QBT241331,Neutral Atom,69.39,213.7,0.99955,Tree,PsiQuantum,2024,20.0,None
+QBT826520,Trapped Ion,356.52,178.83,0.95935,Grid,Google,2026,10.6,Toric Code
+QBT225714,Superconducting,353.17,159.98,0.99369,All-to-All,QuEra,2022,18.9,Cat Qubit
+QBT981875,Topological,186.01,150.3,0.99984,Ring,Rigetti,2018,10.3,Bosonic
+QBT366594,Photonic,83.84,111.38,0.97985,Linear,QuEra,2018,10.2,Bosonic
+QBT567304,Spin Qubit,344.78,121.05,0.97441,Grid,Alice & Bob,2020,17.4,Bosonic
+QBT342552,Superconducting,26.72,48.03,0.99007,Ring,Quantinuum,2020,17.3,None
+QBT707481,Superconducting,252.14,104.69,0.9803,All-to-All,Google,2020,10.8,Cat Qubit
+QBT232636,Superconducting,461.77,112.83,0.97443,Ring,Atom Computing,2023,13.1,Toric Code
+QBT435181,Photonic,357.68,6.01,0.98044,Linear,Rigetti,2023,15.0,Toric Code
+QBT624058,Trapped Ion,211.32,107.36,0.99522,All-to-All,IonQ,2022,11.5,Bacon-Shor
+QBT749364,Topological,202.99,221.14,0.95256,Linear,IBM,2018,11.0,None
+QBT879813,Neutral Atom,56.43,290.66,0.9606,Ring,Quantinuum,2024,18.0,Cat Qubit
+QBT569206,Topological,27.56,47.26,0.99835,Heavy-Hex,IonQ,2019,18.9,Color Code
+QBT434349,Superconducting,203.01,169.62,0.98813,Tree,Quantinuum,2021,16.3,Bosonic
+QBT475269,Spin Qubit,17.91,234.12,0.98757,Ring,PsiQuantum,2023,14.7,Toric Code
+QBT521288,Topological,268.74,229.84,0.96056,Grid,Quantinuum,2019,13.7,Steane Code
+QBT839754,Trapped Ion,353.18,199.37,0.9868,Linear,Microsoft,2018,18.1,Toric Code
+QBT259109,Spin Qubit,234.36,92.99,0.98478,Grid,Atom Computing,2018,12.6,None
+QBT289442,Photonic,120.79,256.75,0.97035,Tree,Google,2023,16.8,Color Code
+QBT768644,Trapped Ion,141.42,120.39,0.96734,Linear,Rigetti,2022,19.5,Surface Code
+QBT569205,Superconducting,246.98,296.28,0.95251,Tree,Rigetti,2025,11.6,Steane Code
+QBT631394,Neutral Atom,209.65,294.02,0.96022,Grid,Alice & Bob,2023,11.2,Repetition Code
+QBT632324,Neutral Atom,295.78,89.06,0.99627,Tree,IBM,2018,12.7,Steane Code
+QBT504741,Neutral Atom,91.52,80.71,0.9578,Ring,Quantinuum,2020,19.1,Color Code
+QBT261542,Topological,119.12,100.48,0.99146,Linear,PsiQuantum,2023,14.6,Color Code
+QBT101541,Neutral Atom,385.52,204.97,0.96157,Tree,Atom Computing,2022,17.6,Bacon-Shor
+QBT876713,Superconducting,242.87,123.52,0.98741,All-to-All,IonQ,2020,12.1,Bacon-Shor
+QBT445247,Photonic,101.42,224.09,0.98852,Tree,IonQ,2019,18.0,Bosonic
+QBT129734,Neutral Atom,371.66,27.97,0.96956,Heavy-Hex,QuEra,2024,17.3,Cat Qubit
+QBT272606,Photonic,383.25,190.19,0.97493,All-to-All,Rigetti,2020,15.8,Repetition Code
+QBT257589,Topological,187.39,88.53,0.98412,Linear,QuEra,2019,17.5,LDPC
+QBT114647,Topological,128.77,174.89,0.96388,Ring,PsiQuantum,2021,19.8,Repetition Code
+QBT151075,Spin Qubit,97.97,191.38,0.96907,Ring,Atom Computing,2023,12.5,Bacon-Shor
+QBT144664,Spin Qubit,15.62,55.31,0.97957,Tree,PsiQuantum,2024,15.9,None
+QBT373801,Photonic,97.08,49.22,0.95862,Heavy-Hex,Alice & Bob,2018,17.0,Toric Code
+QBT852267,Neutral Atom,36.62,208.68,0.99736,Tree,Quantinuum,2021,15.3,LDPC
+QBT684598,Topological,429.74,244.11,0.97967,Tree,Quantinuum,2026,14.7,LDPC
+QBT737453,Spin Qubit,349.92,242.9,0.99246,Ring,PsiQuantum,2022,17.8,Color Code
+QBT988170,Trapped Ion,327.38,232.58,0.99697,Grid,Atom Computing,2019,11.4,Surface Code
+QBT425936,Photonic,88.23,107.78,0.97335,All-to-All,IBM,2025,15.2,Color Code
+QBT227411,Topological,40.28,128.14,0.97377,Heavy-Hex,QuEra,2022,17.3,Toric Code
+QBT351989,Superconducting,186.68,158.08,0.95118,Tree,IBM,2019,12.2,Bacon-Shor
+QBT267976,Photonic,205.06,222.28,0.96991,Grid,IonQ,2018,15.0,None
+QBT267888,Photonic,285.39,193.13,0.96041,Grid,Atom Computing,2018,14.6,Bacon-Shor
+QBT539440,Topological,81.64,151.52,0.95412,Tree,Quantinuum,2026,15.8,Toric Code
+QBT685800,Topological,335.76,232.81,0.96762,All-to-All,Microsoft,2019,19.0,Steane Code
+QBT549357,Topological,471.61,259.26,0.96001,Grid,IonQ,2024,17.1,Bosonic
+QBT176429,Photonic,122.55,134.65,0.97049,Heavy-Hex,Rigetti,2023,15.6,Toric Code
+QBT341290,Trapped Ion,90.36,237.06,0.98555,Linear,Google,2026,13.8,LDPC
+QBT402517,Photonic,13.72,207.98,0.98649,Grid,Alice & Bob,2020,11.0,None
+QBT423840,Superconducting,80.07,207.16,0.95129,Linear,Rigetti,2026,10.1,Toric Code
+QBT797354,Photonic,31.95,227.45,0.97383,Grid,Rigetti,2022,15.8,Toric Code
+QBT276101,Topological,96.09,215.05,0.97435,Linear,Google,2025,17.7,Repetition Code
+QBT507712,Superconducting,114.8,219.7,0.95633,All-to-All,QuEra,2020,18.7,Repetition Code
+QBT737490,Superconducting,76.52,244.61,0.95126,Ring,Quantinuum,2021,13.2,Toric Code
+QBT483329,Spin Qubit,207.22,200.74,0.98054,Ring,Rigetti,2021,19.7,LDPC
+QBT646028,Trapped Ion,16.91,141.85,0.95645,All-to-All,IBM,2022,13.9,None
+QBT823678,Neutral Atom,346.57,156.67,0.98202,Heavy-Hex,Rigetti,2024,16.4,None
+QBT516100,Trapped Ion,346.04,32.69,0.96217,Tree,Rigetti,2019,17.9,Color Code
+QBT410971,Photonic,354.29,34.47,0.95703,Heavy-Hex,Quantinuum,2018,10.8,Cat Qubit
+QBT462571,Neutral Atom,348.58,253.89,0.95417,Linear,Quantinuum,2022,12.6,Repetition Code
+QBT676558,Trapped Ion,112.32,239.55,0.96869,Grid,IonQ,2023,16.8,LDPC
+QBT155182,Spin Qubit,97.74,192.26,0.9526,Ring,Google,2022,17.7,None
+QBT911700,Superconducting,365.19,38.75,0.95505,Tree,IBM,2021,10.5,Color Code
+QBT362982,Neutral Atom,465.91,282.25,0.96373,Tree,Google,2024,16.4,Cat Qubit
+QBT825850,Superconducting,233.7,14.98,0.95299,Linear,Google,2022,18.3,LDPC
+QBT648340,Neutral Atom,134.16,155.07,0.96336,Linear,Google,2019,17.5,Bosonic
+QBT806403,Photonic,428.25,115.02,0.95928,All-to-All,IBM,2021,19.9,Color Code
+QBT506383,Neutral Atom,102.96,53.44,0.95469,Grid,QuEra,2019,13.1,Bosonic
+QBT281876,Trapped Ion,406.48,140.82,0.99646,Tree,PsiQuantum,2023,16.8,LDPC
+QBT334587,Neutral Atom,342.6,153.09,0.96898,Grid,Rigetti,2021,19.7,Toric Code
+QBT507257,Photonic,39.23,5.83,0.9765,Heavy-Hex,Google,2026,19.2,Color Code
+QBT463451,Trapped Ion,112.95,263.02,0.98911,Grid,IBM,2018,17.5,None
+QBT245784,Neutral Atom,16.31,34.74,0.95382,Tree,Atom Computing,2025,10.4,Repetition Code
+QBT249193,Trapped Ion,43.49,156.31,0.98784,Ring,Google,2019,16.2,Bosonic
+QBT917028,Topological,44.68,131.25,0.98325,All-to-All,QuEra,2026,19.4,Steane Code
+QBT248002,Photonic,193.24,265.4,0.95731,Heavy-Hex,Rigetti,2024,13.4,Bacon-Shor
+QBT691758,Topological,30.6,291.4,0.97148,Grid,QuEra,2024,19.8,Toric Code
+QBT209128,Superconducting,383.96,184.07,0.9801,Ring,IonQ,2021,19.1,Color Code
+QBT334966,Neutral Atom,276.35,156.27,0.99677,Tree,QuEra,2019,14.6,Bacon-Shor
+QBT577780,Spin Qubit,318.48,228.91,0.97528,Tree,Atom Computing,2018,11.8,LDPC
+QBT378892,Superconducting,101.25,200.07,0.98713,Grid,Google,2022,18.4,Color Code
+QBT791926,Superconducting,197.54,74.48,0.99716,All-to-All,Google,2020,13.0,Toric Code
+QBT683660,Neutral Atom,309.26,229.54,0.99096,Grid,Atom Computing,2024,13.4,Bacon-Shor
+QBT950656,Spin Qubit,467.52,276.35,0.96867,Heavy-Hex,Microsoft,2024,13.2,Steane Code
+QBT584776,Photonic,65.64,94.69,0.99373,Heavy-Hex,Microsoft,2019,18.5,Surface Code
+QBT560518,Neutral Atom,133.06,145.06,0.96676,Heavy-Hex,Google,2021,15.0,LDPC
+QBT868288,Superconducting,202.47,265.46,0.95219,Grid,IBM,2025,17.7,Bacon-Shor
+QBT268127,Superconducting,426.33,29.25,0.99473,Tree,IonQ,2018,11.6,Cat Qubit
+QBT508465,Trapped Ion,457.4,256.39,0.99898,All-to-All,Rigetti,2021,14.3,Bosonic
+QBT857638,Topological,27.78,125.78,0.96509,Tree,Alice & Bob,2019,16.9,None
+QBT445438,Spin Qubit,459.32,123.6,0.99238,Ring,PsiQuantum,2025,17.1,LDPC
+QBT568718,Spin Qubit,132.41,25.6,0.98824,Grid,Google,2019,16.6,Toric Code
+QBT280801,Photonic,49.32,198.03,0.95283,Linear,QuEra,2018,19.1,Bacon-Shor
+QBT110727,Photonic,59.37,85.53,0.99172,Ring,Quantinuum,2026,17.1,Surface Code
+QBT529913,Spin Qubit,360.38,124.1,0.9562,All-to-All,Google,2025,18.0,LDPC
+QBT719221,Superconducting,316.19,153.06,0.97962,All-to-All,Atom Computing,2018,12.0,LDPC
+QBT568598,Spin Qubit,162.87,155.54,0.99607,All-to-All,Quantinuum,2019,10.7,Steane Code
+QBT122363,Trapped Ion,317.27,29.78,0.96116,Tree,IBM,2024,15.7,Toric Code
+QBT945809,Superconducting,121.7,205.51,0.9925,Tree,PsiQuantum,2018,15.2,Bosonic
+QBT120385,Trapped Ion,247.27,36.93,0.95876,Grid,Microsoft,2025,11.4,Repetition Code
+QBT971724,Superconducting,438.35,176.85,0.96908,Grid,Atom Computing,2019,11.0,Color Code
+QBT632453,Neutral Atom,158.03,197.56,0.98039,All-to-All,Atom Computing,2020,14.5,Cat Qubit
+QBT137579,Superconducting,16.97,171.17,0.95853,Heavy-Hex,Quantinuum,2021,19.1,Bacon-Shor
+QBT131361,Superconducting,365.78,73.79,0.99708,Tree,QuEra,2020,10.5,Color Code
+QBT640172,Neutral Atom,292.66,97.84,0.99023,Heavy-Hex,QuEra,2025,18.8,Steane Code
+QBT864071,Topological,93.45,90.32,0.96298,Ring,IonQ,2023,13.0,Surface Code
+QBT663568,Topological,171.03,103.08,0.98292,Tree,Rigetti,2021,10.3,Repetition Code
+QBT941238,Neutral Atom,164.36,209.37,0.96963,Ring,Rigetti,2020,11.6,Bacon-Shor
+QBT858115,Neutral Atom,123.08,287.83,0.99891,All-to-All,PsiQuantum,2018,11.2,Repetition Code
+QBT776423,Trapped Ion,475.91,189.07,0.97083,Grid,IonQ,2024,16.3,Surface Code
+QBT340605,Superconducting,81.88,45.76,0.97354,Grid,Alice & Bob,2025,17.4,None
+QBT936316,Topological,78.17,260.61,0.9682,Ring,IonQ,2025,15.0,Bosonic
+QBT884184,Spin Qubit,341.69,26.83,0.95981,Heavy-Hex,IBM,2021,16.4,Bosonic
+QBT643967,Superconducting,279.89,148.85,0.99618,Tree,Atom Computing,2019,17.3,Cat Qubit
+QBT958667,Neutral Atom,357.95,290.28,0.97699,Heavy-Hex,QuEra,2025,11.1,None
+QBT637933,Trapped Ion,203.31,75.91,0.99728,Tree,Rigetti,2018,17.5,Toric Code
+QBT116083,Topological,290.89,270.6,0.95615,All-to-All,PsiQuantum,2020,10.8,Cat Qubit
+QBT588011,Spin Qubit,290.87,156.53,0.96076,Grid,PsiQuantum,2026,13.0,Cat Qubit
+QBT438807,Neutral Atom,345.13,242.53,0.9995,Grid,Rigetti,2019,11.0,Color Code
+QBT141467,Superconducting,33.35,93.01,0.98767,All-to-All,Microsoft,2024,10.0,Color Code
+QBT277953,Trapped Ion,186.16,55.46,0.96035,Grid,PsiQuantum,2026,13.4,Color Code
+QBT846821,Spin Qubit,412.44,94.14,0.95442,Grid,Quantinuum,2020,12.5,Surface Code
+QBT713971,Spin Qubit,486.74,52.91,0.96289,All-to-All,Google,2023,11.6,Bacon-Shor
+QBT715947,Trapped Ion,101.9,31.28,0.97157,All-to-All,Google,2018,17.5,None
+QBT210719,Photonic,300.89,289.69,0.99897,Tree,Microsoft,2026,14.1,Bacon-Shor
+QBT570929,Spin Qubit,140.7,79.5,0.97253,Ring,Google,2019,12.8,Cat Qubit
+QBT208589,Photonic,142.84,19.02,0.95289,Linear,Quantinuum,2020,12.7,Repetition Code
+QBT418970,Photonic,148.86,183.79,0.99964,Tree,Atom Computing,2022,12.9,Steane Code
+QBT883981,Topological,342.31,148.91,0.97497,Ring,IonQ,2025,18.0,Toric Code
+QBT877458,Trapped Ion,387.97,144.41,0.96439,All-to-All,Alice & Bob,2022,16.0,Steane Code
+QBT979731,Topological,322.62,190.08,0.99557,Heavy-Hex,Google,2018,12.0,None
+QBT211959,Superconducting,337.59,39.25,0.962,Linear,IonQ,2026,12.8,Toric Code
+QBT507865,Neutral Atom,433.35,64.95,0.98581,All-to-All,Microsoft,2022,16.3,Surface Code
+QBT274013,Topological,333.99,299.05,0.99645,All-to-All,Quantinuum,2026,16.1,Steane Code
+QBT463775,Superconducting,186.32,71.1,0.95643,Ring,Rigetti,2025,15.4,Color Code
+QBT516894,Spin Qubit,242.84,222.54,0.95224,Heavy-Hex,IBM,2024,18.5,Cat Qubit
+QBT327146,Spin Qubit,274.07,228.46,0.96487,Tree,Google,2019,14.4,Cat Qubit
+QBT735898,Superconducting,332.71,60.41,0.96648,Ring,Quantinuum,2019,13.9,Repetition Code
+QBT587071,Superconducting,368.43,124.71,0.95087,Linear,QuEra,2021,18.2,Steane Code
+QBT960604,Topological,384.29,149.56,0.99915,All-to-All,Rigetti,2023,10.7,Bacon-Shor
+QBT569133,Superconducting,406.28,277.87,0.97124,Heavy-Hex,Atom Computing,2023,19.7,Color Code
+QBT565432,Superconducting,34.69,239.48,0.96637,Ring,Rigetti,2022,10.1,Repetition Code
+QBT243883,Photonic,199.23,10.69,0.97689,Heavy-Hex,QuEra,2018,13.8,None
+QBT852154,Spin Qubit,134.7,187.58,0.96185,Linear,PsiQuantum,2019,17.4,LDPC
+QBT445759,Neutral Atom,488.75,129.81,0.99555,All-to-All,Google,2020,16.2,LDPC
+QBT711488,Spin Qubit,493.43,122.28,0.96637,Tree,Rigetti,2024,19.6,LDPC
+QBT173961,Trapped Ion,420.7,82.85,0.97548,Grid,Microsoft,2025,12.6,LDPC
+QBT455211,Photonic,388.56,217.65,0.96681,Ring,Rigetti,2020,13.9,Bacon-Shor
+QBT156222,Neutral Atom,346.2,84.4,0.98344,Heavy-Hex,Microsoft,2022,17.5,Cat Qubit
+QBT561012,Spin Qubit,455.39,174.13,0.95786,Heavy-Hex,Alice & Bob,2024,13.5,Toric Code
+QBT817643,Trapped Ion,346.82,211.91,0.99343,Tree,IBM,2020,15.0,Surface Code
+QBT208943,Topological,79.04,95.24,0.96916,Heavy-Hex,IonQ,2024,19.6,None
+QBT148198,Trapped Ion,53.11,251.83,0.99566,Grid,Atom Computing,2018,17.8,LDPC
+QBT873402,Photonic,252.6,131.29,0.9968,Heavy-Hex,Google,2023,12.6,Repetition Code
+QBT523365,Spin Qubit,264.99,169.59,0.99676,Grid,QuEra,2019,12.5,Steane Code
+QBT571296,Topological,239.04,231.41,0.99109,Tree,IonQ,2019,11.0,Color Code
+QBT789397,Trapped Ion,356.72,146.03,0.97848,Heavy-Hex,Atom Computing,2020,13.3,Bacon-Shor
+QBT348984,Superconducting,319.5,44.32,0.99054,All-to-All,QuEra,2022,17.2,Surface Code
+QBT218349,Topological,232.48,165.26,0.99645,Tree,Atom Computing,2026,10.5,LDPC
+QBT341037,Trapped Ion,96.76,265.32,0.99544,Ring,Google,2026,10.2,Surface Code
+QBT195230,Superconducting,147.87,123.07,0.96543,Grid,Google,2022,13.2,Repetition Code
+QBT302872,Trapped Ion,226.41,231.08,0.95737,Heavy-Hex,Google,2026,18.5,LDPC
+QBT100668,Neutral Atom,212.39,102.56,0.98444,Grid,IBM,2026,14.0,Cat Qubit
+QBT647079,Neutral Atom,437.61,34.92,0.96992,Heavy-Hex,Atom Computing,2021,14.7,Cat Qubit
+QBT587293,Topological,342.63,249.55,0.9972,Heavy-Hex,IBM,2026,11.2,Steane Code
+QBT985280,Topological,182.89,294.26,0.97986,Ring,Atom Computing,2019,12.5,Steane Code
+QBT166769,Photonic,476.15,148.61,0.96147,Ring,QuEra,2023,18.1,LDPC
+QBT265227,Neutral Atom,181.71,145.7,0.97521,Heavy-Hex,IonQ,2019,13.1,Steane Code
+QBT170611,Topological,236.67,185.58,0.95687,Linear,Atom Computing,2021,16.6,LDPC
+QBT154362,Spin Qubit,174.33,195.45,0.95347,Linear,Rigetti,2021,14.3,Steane Code
+QBT975258,Superconducting,74.37,191.38,0.96454,Grid,Quantinuum,2023,14.5,Cat Qubit
+QBT758199,Trapped Ion,407.39,92.28,0.99805,Tree,Atom Computing,2022,12.6,Repetition Code
+QBT996425,Spin Qubit,119.77,207.22,0.9622,Linear,IBM,2021,15.6,Steane Code
+QBT217029,Superconducting,126.45,129.69,0.98827,Linear,Google,2020,17.3,Repetition Code
+QBT258255,Spin Qubit,249.55,269.82,0.95091,Linear,Microsoft,2019,16.3,Color Code
+QBT175696,Topological,421.86,7.28,0.96295,All-to-All,Google,2021,10.8,Bosonic
+QBT554554,Spin Qubit,15.15,88.39,0.98027,Linear,IonQ,2019,19.6,Color Code
+QBT475670,Topological,290.55,114.67,0.99238,Tree,IonQ,2026,18.4,Toric Code
+QBT263337,Neutral Atom,241.26,155.86,0.98798,Linear,IonQ,2022,16.5,Color Code
+QBT479533,Trapped Ion,333.89,69.69,0.95067,Tree,Rigetti,2018,18.7,Cat Qubit
+QBT230051,Trapped Ion,106.67,123.52,0.9881,Ring,QuEra,2026,14.1,Bacon-Shor
+QBT169684,Neutral Atom,194.65,219.81,0.98477,Ring,Atom Computing,2021,19.2,Toric Code
+QBT238272,Photonic,277.27,25.64,0.99963,Tree,IonQ,2025,17.9,None
+QBT825250,Photonic,100.1,82.63,0.98419,Heavy-Hex,Quantinuum,2023,14.2,Repetition Code
+QBT188929,Trapped Ion,246.4,142.57,0.97866,Grid,PsiQuantum,2020,16.1,Toric Code
+QBT975071,Photonic,457.94,271.82,0.9702,Grid,PsiQuantum,2026,12.6,Repetition Code
+QBT992179,Topological,494.07,138.1,0.97491,All-to-All,IonQ,2026,16.6,Cat Qubit
+QBT402522,Spin Qubit,357.02,99.86,0.97095,Ring,QuEra,2023,15.0,None
+QBT299793,Spin Qubit,279.18,87.05,0.96783,All-to-All,Atom Computing,2026,13.7,LDPC
+QBT460919,Trapped Ion,136.16,178.91,0.98065,Tree,QuEra,2019,13.0,Repetition Code
+QBT493955,Topological,246.18,85.95,0.95167,All-to-All,Atom Computing,2023,11.4,None
+QBT262127,Photonic,269.07,64.92,0.98737,Grid,Atom Computing,2026,18.9,Bacon-Shor
+QBT430108,Superconducting,185.01,233.11,0.95531,Ring,Rigetti,2021,18.4,Surface Code
+QBT126970,Spin Qubit,468.81,171.39,0.99422,All-to-All,Rigetti,2018,18.6,Repetition Code
+QBT150791,Spin Qubit,422.72,158.8,0.95909,Grid,Google,2026,19.8,Cat Qubit
+QBT318858,Spin Qubit,118.5,108.57,0.99371,All-to-All,IBM,2019,17.1,Repetition Code
+QBT135016,Neutral Atom,171.82,248.64,0.95092,Grid,Alice & Bob,2019,12.4,None
+QBT967359,Neutral Atom,417.12,229.12,0.9736,Grid,QuEra,2023,18.6,Cat Qubit
+QBT833570,Photonic,366.06,273.87,0.99083,All-to-All,Alice & Bob,2022,16.9,Repetition Code
+QBT616631,Topological,41.37,240.36,0.97889,Ring,IonQ,2021,11.3,Toric Code
+QBT376537,Topological,296.85,273.26,0.98127,Tree,QuEra,2025,12.1,Surface Code
+QBT202782,Trapped Ion,181.75,21.24,0.97647,Linear,Alice & Bob,2023,15.6,LDPC
+QBT887498,Photonic,438.14,89.7,0.95636,Grid,Rigetti,2025,15.3,Repetition Code
+QBT713732,Neutral Atom,350.5,134.34,0.97122,Heavy-Hex,Quantinuum,2023,19.1,LDPC
+QBT649678,Neutral Atom,55.89,81.77,0.96236,Grid,Quantinuum,2020,12.1,Steane Code
+QBT728438,Topological,231.8,281.67,0.96992,Tree,Quantinuum,2025,13.0,Steane Code
+QBT790025,Topological,291.78,24.35,0.98247,Linear,Quantinuum,2021,19.1,None
+QBT981256,Spin Qubit,153.04,248.05,0.99363,Tree,Microsoft,2024,19.1,Bosonic
+QBT119134,Trapped Ion,46.44,107.96,0.98945,Heavy-Hex,Google,2022,19.4,Color Code
+QBT916850,Neutral Atom,495.61,107.12,0.97659,Ring,PsiQuantum,2023,16.4,Bacon-Shor
+QBT922877,Topological,78.73,23.56,0.96349,Tree,Atom Computing,2025,12.7,Color Code
+QBT781677,Superconducting,443.39,41.53,0.96375,Grid,Google,2023,12.5,Cat Qubit
+QBT901030,Photonic,107.65,243.2,0.96501,All-to-All,Quantinuum,2020,14.2,Cat Qubit
+QBT616755,Photonic,306.52,162.38,0.99774,Heavy-Hex,Google,2019,12.2,Repetition Code
+QBT785053,Trapped Ion,360.17,128.73,0.97535,All-to-All,Quantinuum,2023,11.4,Bacon-Shor
+QBT537202,Neutral Atom,19.43,164.28,0.97722,Heavy-Hex,Microsoft,2024,17.0,Toric Code
+QBT536126,Trapped Ion,51.57,291.77,0.97,Heavy-Hex,QuEra,2025,14.6,Repetition Code
+QBT276064,Trapped Ion,341.2,10.58,0.97695,Heavy-Hex,Alice & Bob,2018,17.9,Bacon-Shor
+QBT437494,Spin Qubit,396.39,154.82,0.99042,Grid,Google,2022,18.8,Surface Code
+QBT888904,Photonic,79.02,94.45,0.96883,Linear,PsiQuantum,2024,10.7,Bacon-Shor
+QBT363987,Spin Qubit,152.92,167.61,0.95579,Tree,Atom Computing,2018,19.6,Steane Code
+QBT716281,Neutral Atom,326.31,124.77,0.95625,Grid,Alice & Bob,2023,16.9,Bosonic
+QBT921077,Photonic,197.54,198.06,0.9972,Ring,IBM,2026,17.3,LDPC
+QBT630017,Superconducting,311.42,59.4,0.98167,Tree,Alice & Bob,2023,16.0,Bacon-Shor
+QBT818777,Spin Qubit,108.06,98.97,0.95292,Ring,Atom Computing,2025,15.3,Cat Qubit
+QBT818452,Superconducting,427.1,249.49,0.97942,Grid,Quantinuum,2024,12.0,Repetition Code
+QBT838008,Topological,120.46,27.08,0.96822,Ring,PsiQuantum,2026,19.9,Steane Code
+QBT912461,Topological,69.96,180.69,0.97631,Tree,Google,2021,12.5,Toric Code
+QBT205236,Spin Qubit,229.21,129.69,0.97805,Tree,Google,2026,20.0,Cat Qubit
+QBT302953,Neutral Atom,41.63,270.81,0.99489,Linear,Atom Computing,2025,13.2,LDPC
+QBT606841,Trapped Ion,67.52,257.04,0.99041,Heavy-Hex,PsiQuantum,2026,18.1,Bosonic
+QBT562203,Trapped Ion,278.21,141.17,0.95151,Tree,IonQ,2020,10.9,Color Code
+QBT365191,Spin Qubit,25.6,117.95,0.97203,Ring,Rigetti,2023,10.9,Surface Code
+QBT169704,Spin Qubit,405.11,153.74,0.98491,All-to-All,Quantinuum,2023,17.8,Steane Code
+QBT698507,Photonic,214.55,88.76,0.98804,Ring,IBM,2018,13.3,Repetition Code
+QBT633071,Photonic,34.17,118.82,0.96724,Ring,Atom Computing,2020,12.3,Surface Code
+QBT365060,Spin Qubit,449.18,142.1,0.99685,All-to-All,QuEra,2018,19.2,Repetition Code
+QBT673127,Spin Qubit,260.93,20.66,0.96355,All-to-All,Atom Computing,2022,14.3,LDPC
+QBT822116,Spin Qubit,373.18,229.72,0.9841,Grid,Alice & Bob,2025,17.3,Bosonic
+QBT868690,Superconducting,471.31,85.26,0.95855,Heavy-Hex,Atom Computing,2018,15.9,Repetition Code
+QBT705089,Photonic,128.32,229.83,0.9608,Tree,Google,2024,15.5,Color Code
+QBT922063,Superconducting,200.64,99.87,0.95937,Linear,Quantinuum,2023,17.8,Repetition Code
+QBT444278,Superconducting,110.01,255.86,0.96794,Linear,PsiQuantum,2021,14.4,None
+QBT418424,Topological,290.67,266.28,0.95156,All-to-All,Rigetti,2021,12.6,Bosonic
+QBT733255,Trapped Ion,183.88,265.43,0.95354,Linear,PsiQuantum,2025,14.2,Repetition Code
+QBT940161,Topological,120.22,49.25,0.96876,Grid,Quantinuum,2025,16.6,Repetition Code
+QBT564310,Spin Qubit,264.08,134.21,0.9724,Tree,IonQ,2026,18.3,Bosonic
+QBT125513,Photonic,270.28,47.64,0.99283,All-to-All,Atom Computing,2025,18.0,Bacon-Shor
+QBT784292,Neutral Atom,422.88,10.69,0.99501,Tree,Atom Computing,2020,19.6,Color Code
+QBT686856,Spin Qubit,364.25,109.15,0.95455,Heavy-Hex,Google,2021,17.8,LDPC
+QBT283944,Topological,273.01,174.07,0.97454,Tree,IonQ,2022,19.0,LDPC
+QBT511962,Topological,125.42,161.91,0.95089,Tree,IonQ,2025,18.5,Steane Code
+QBT190198,Topological,363.75,112.6,0.95418,Grid,Rigetti,2023,12.6,Color Code
+QBT960587,Superconducting,315.2,66.91,0.95758,Heavy-Hex,IonQ,2022,18.5,None
+QBT532540,Superconducting,140.71,36.28,0.96744,Tree,Quantinuum,2023,13.6,Bacon-Shor
+QBT427758,Spin Qubit,124.74,178.79,0.95695,Grid,PsiQuantum,2019,18.4,Steane Code
+QBT274150,Superconducting,345.85,272.06,0.97733,Linear,Atom Computing,2021,17.1,Bosonic
+QBT588354,Topological,39.26,14.49,0.97122,Linear,Google,2024,17.1,LDPC
+QBT315904,Trapped Ion,106.21,290.38,0.99543,Linear,Microsoft,2025,15.3,Bacon-Shor
+QBT752802,Photonic,420.1,25.62,0.99013,Heavy-Hex,QuEra,2024,15.8,Color Code
+QBT210931,Superconducting,402.61,232.99,0.98728,Linear,PsiQuantum,2021,12.0,Surface Code
+QBT868928,Spin Qubit,118.29,233.2,0.98926,Heavy-Hex,Microsoft,2020,14.0,Cat Qubit
+QBT893484,Photonic,136.85,41.88,0.99508,Linear,Google,2025,13.2,Steane Code
+QBT141725,Neutral Atom,277.9,90.52,0.99255,Grid,Microsoft,2020,16.5,LDPC
+QBT918533,Neutral Atom,176.74,116.94,0.97616,All-to-All,IonQ,2021,14.9,LDPC
+QBT988572,Photonic,468.46,20.58,0.97212,Heavy-Hex,Atom Computing,2022,12.5,LDPC
+QBT182531,Trapped Ion,87.55,235.66,0.97929,Heavy-Hex,QuEra,2025,10.4,Bacon-Shor
+QBT956323,Topological,82.18,271.4,0.95502,Grid,PsiQuantum,2024,16.9,Bosonic
+QBT665681,Topological,168.34,69.44,0.97904,Heavy-Hex,PsiQuantum,2025,19.2,None
+QBT305809,Superconducting,130.09,213.57,0.9925,Ring,Google,2019,15.3,Bacon-Shor
+QBT941262,Trapped Ion,116.93,55.17,0.9555,All-to-All,IBM,2019,15.0,Bacon-Shor
+QBT157086,Topological,182.77,218.9,0.97095,Ring,Microsoft,2022,19.6,Cat Qubit
+QBT657232,Photonic,383.36,266.39,0.95539,Ring,IBM,2019,12.8,Bosonic
+QBT295020,Topological,95.8,59.47,0.98174,Grid,Google,2023,10.6,Bacon-Shor
+QBT928251,Photonic,444.04,76.18,0.99493,Tree,QuEra,2018,13.0,Surface Code
+QBT298258,Spin Qubit,175.44,235.63,0.96854,Heavy-Hex,Google,2020,18.1,LDPC
+QBT454997,Superconducting,233.32,206.2,0.96688,Linear,PsiQuantum,2025,16.8,Surface Code
+QBT572366,Spin Qubit,13.46,203.21,0.98085,All-to-All,Google,2019,16.7,Bosonic
+QBT771500,Superconducting,210.28,106.55,0.97532,Heavy-Hex,Atom Computing,2020,14.9,Steane Code
+QBT874331,Superconducting,236.9,282.54,0.99818,Tree,IBM,2023,12.3,Color Code
+QBT773253,Neutral Atom,86.75,299.72,0.96206,Tree,QuEra,2022,14.3,Repetition Code
+QBT624179,Neutral Atom,365.17,281.2,0.97505,Linear,Atom Computing,2018,17.2,Cat Qubit
+QBT765876,Neutral Atom,168.0,45.13,0.99854,Tree,Quantinuum,2025,15.7,Color Code
+QBT507851,Photonic,428.18,32.83,0.97705,Ring,QuEra,2018,19.5,None
+QBT656197,Photonic,295.86,77.38,0.9799,Heavy-Hex,Alice & Bob,2020,19.9,Color Code
+QBT901398,Topological,149.18,106.91,0.98065,Heavy-Hex,IonQ,2021,17.1,Cat Qubit
+QBT464454,Neutral Atom,461.97,106.81,0.98154,Tree,IBM,2018,12.8,Toric Code
+QBT449762,Superconducting,435.47,239.82,0.96874,All-to-All,Atom Computing,2022,17.7,Steane Code
+QBT760226,Topological,96.47,136.29,0.96624,Ring,PsiQuantum,2022,15.4,Surface Code
+QBT759541,Neutral Atom,56.86,112.46,0.97027,Grid,IBM,2019,14.2,LDPC
+QBT380262,Neutral Atom,195.39,279.39,0.95434,Ring,Rigetti,2024,18.9,Surface Code
+QBT550903,Photonic,75.98,274.71,0.95887,All-to-All,Google,2024,15.2,None
+QBT199650,Spin Qubit,473.62,39.14,0.95272,All-to-All,QuEra,2018,12.2,LDPC
+QBT819640,Photonic,12.89,201.37,0.99525,Linear,IonQ,2021,13.1,None
+QBT580816,Trapped Ion,192.2,5.75,0.96645,Heavy-Hex,Google,2024,16.8,Surface Code
+QBT616182,Superconducting,198.93,294.52,0.96421,Heavy-Hex,Google,2026,11.6,Steane Code
+QBT175039,Spin Qubit,194.4,233.85,0.98736,All-to-All,Alice & Bob,2021,19.6,None
+QBT337857,Superconducting,170.01,66.73,0.99635,Linear,Alice & Bob,2026,11.2,Surface Code
+QBT966747,Neutral Atom,300.26,125.73,0.99881,All-to-All,PsiQuantum,2020,17.6,Cat Qubit
+QBT759899,Spin Qubit,241.51,84.88,0.95561,Linear,Quantinuum,2020,17.5,Surface Code
+QBT428384,Topological,311.58,287.69,0.9929,Ring,Atom Computing,2023,18.0,Cat Qubit
+QBT170575,Neutral Atom,103.61,6.22,0.9871,All-to-All,Alice & Bob,2025,14.9,Repetition Code
+QBT357832,Spin Qubit,186.16,260.23,0.96032,All-to-All,QuEra,2018,20.0,Steane Code
+QBT532081,Spin Qubit,298.8,162.66,0.95918,Tree,Alice & Bob,2022,12.9,Steane Code
+QBT563018,Superconducting,110.27,293.91,0.97874,Linear,Alice & Bob,2023,15.7,Repetition Code
+QBT488291,Superconducting,300.26,292.7,0.98191,Ring,Atom Computing,2019,13.5,Surface Code
+QBT453908,Neutral Atom,475.11,172.42,0.99925,Tree,Alice & Bob,2023,11.4,Cat Qubit
+QBT267722,Topological,474.5,140.03,0.95976,Heavy-Hex,Microsoft,2025,12.3,Toric Code
+QBT976789,Topological,209.06,198.91,0.95658,Grid,IonQ,2020,15.4,None
+QBT948145,Topological,411.14,79.79,0.97073,All-to-All,Alice & Bob,2021,17.3,Repetition Code
+QBT130883,Trapped Ion,206.07,51.6,0.95348,Grid,Quantinuum,2018,11.7,None
+QBT610482,Topological,92.32,51.62,0.97072,Ring,Rigetti,2021,14.9,Repetition Code
+QBT243654,Neutral Atom,161.99,93.55,0.95719,Tree,PsiQuantum,2020,18.4,Surface Code
+QBT328018,Spin Qubit,413.4,180.33,0.99558,All-to-All,Quantinuum,2021,15.5,None
+QBT441726,Neutral Atom,113.39,123.0,0.9895,All-to-All,Quantinuum,2018,14.3,Surface Code
+QBT263750,Superconducting,300.74,279.08,0.98754,Ring,IonQ,2021,13.3,Toric Code
+QBT913078,Photonic,49.83,82.66,0.95954,Tree,PsiQuantum,2022,16.5,Repetition Code
+QBT585764,Photonic,305.93,130.36,0.97619,Linear,Google,2026,14.2,None
+QBT229718,Superconducting,251.44,165.97,0.99397,Linear,Quantinuum,2019,11.0,LDPC
+QBT670579,Superconducting,494.15,298.95,0.95397,Grid,Microsoft,2021,12.4,Steane Code
+QBT948937,Spin Qubit,479.45,16.08,0.96486,Grid,Quantinuum,2024,15.6,Surface Code
+QBT465925,Trapped Ion,442.4,32.69,0.99617,Heavy-Hex,IBM,2025,12.2,Toric Code
+QBT375313,Photonic,238.89,196.49,0.96379,Linear,PsiQuantum,2025,16.5,Toric Code
+QBT869123,Spin Qubit,472.89,251.97,0.99692,Tree,IonQ,2025,16.9,Color Code
+QBT663543,Trapped Ion,254.01,174.66,0.95503,Linear,Quantinuum,2024,19.6,Bosonic
+QBT582976,Trapped Ion,364.64,106.2,0.95922,Tree,Atom Computing,2019,14.5,Steane Code
+QBT680743,Superconducting,155.69,247.6,0.95672,All-to-All,PsiQuantum,2019,14.1,Repetition Code
+QBT855333,Photonic,376.63,207.33,0.96387,All-to-All,IonQ,2023,18.0,Bosonic
+QBT644018,Topological,40.17,104.24,0.99494,All-to-All,IBM,2020,15.9,Repetition Code
+QBT424788,Photonic,476.58,290.11,0.99263,Linear,Rigetti,2019,15.9,Cat Qubit
+QBT542682,Trapped Ion,430.62,88.86,0.96149,Tree,PsiQuantum,2025,13.8,Toric Code
+QBT863027,Topological,372.13,202.28,0.95507,Linear,Quantinuum,2026,11.3,Toric Code
+QBT975248,Spin Qubit,440.0,59.37,0.96387,Grid,Atom Computing,2022,16.7,Toric Code
+QBT304493,Photonic,419.65,27.77,0.98847,All-to-All,Alice & Bob,2020,16.2,Surface Code
+QBT455430,Topological,477.4,298.77,0.99091,Ring,Google,2019,14.0,Cat Qubit
+QBT709699,Trapped Ion,43.65,200.57,0.9657,All-to-All,Google,2023,16.6,Repetition Code
+QBT681591,Topological,309.23,161.4,0.96901,Grid,Quantinuum,2024,17.4,Surface Code
+QBT231681,Superconducting,252.0,149.91,0.99071,Tree,Google,2021,11.7,LDPC
+QBT421724,Trapped Ion,218.98,116.48,0.97659,Heavy-Hex,Atom Computing,2025,19.4,Steane Code
+QBT803705,Topological,149.77,242.16,0.98081,Grid,Google,2024,13.9,Surface Code
+QBT490551,Topological,259.1,176.85,0.98669,Grid,IonQ,2026,17.3,Color Code
+QBT798442,Topological,140.03,211.63,0.99665,Tree,Microsoft,2020,10.5,LDPC
+QBT583693,Trapped Ion,337.98,222.1,0.97819,Heavy-Hex,Google,2025,11.7,LDPC
+QBT995217,Neutral Atom,403.22,190.79,0.96237,Heavy-Hex,IonQ,2019,17.8,Toric Code
+QBT294778,Trapped Ion,496.61,284.91,0.97091,Tree,Google,2022,16.3,Cat Qubit
+QBT875719,Photonic,279.9,14.26,0.95147,Tree,PsiQuantum,2026,15.4,Color Code
+QBT657047,Spin Qubit,388.74,187.56,0.98006,Heavy-Hex,PsiQuantum,2024,12.2,LDPC
+QBT839877,Spin Qubit,345.99,34.67,0.95537,Linear,Alice & Bob,2026,14.4,Surface Code
+QBT586157,Topological,254.79,50.0,0.95182,Ring,Google,2020,17.0,Toric Code
+QBT629639,Topological,14.52,269.47,0.97987,Ring,Atom Computing,2021,13.1,Repetition Code
+QBT777268,Topological,77.14,59.74,0.98462,Linear,Quantinuum,2018,17.1,None
+QBT547663,Neutral Atom,264.74,79.54,0.96315,All-to-All,Quantinuum,2018,10.9,LDPC
+QBT250585,Spin Qubit,487.21,223.48,0.96241,All-to-All,Quantinuum,2026,10.4,Cat Qubit
+QBT439780,Spin Qubit,241.76,264.13,0.99019,All-to-All,IonQ,2023,11.1,Bacon-Shor
+QBT755431,Topological,475.07,260.98,0.9796,All-to-All,PsiQuantum,2022,16.8,None
+QBT375668,Superconducting,80.14,243.56,0.96189,Tree,QuEra,2020,18.4,Steane Code
+QBT764538,Spin Qubit,71.09,299.8,0.97688,Linear,Quantinuum,2025,16.5,None
+QBT161711,Trapped Ion,471.26,150.78,0.99583,Tree,QuEra,2023,17.9,Repetition Code
+QBT755913,Trapped Ion,459.85,276.65,0.99787,Tree,IBM,2026,13.8,Surface Code
+QBT228673,Superconducting,14.8,73.87,0.96118,Tree,Alice & Bob,2023,11.4,None
+QBT126919,Superconducting,47.67,53.18,0.97301,Linear,Alice & Bob,2023,14.1,Bosonic
+QBT556211,Superconducting,296.2,246.56,0.96917,Linear,Google,2025,18.0,Steane Code
+QBT240015,Neutral Atom,424.37,235.27,0.99314,Heavy-Hex,Quantinuum,2018,10.4,Steane Code
+QBT718868,Topological,450.42,82.58,0.95237,Ring,QuEra,2021,18.6,Surface Code
+QBT357340,Trapped Ion,468.32,76.8,0.99794,Linear,PsiQuantum,2020,19.8,Repetition Code
+QBT266619,Topological,451.21,62.47,0.95188,All-to-All,Quantinuum,2020,19.7,Steane Code
+QBT883695,Photonic,153.58,284.39,0.97227,Linear,Microsoft,2020,10.6,Color Code
+QBT539226,Topological,427.38,25.19,0.97509,Grid,Microsoft,2021,11.6,Toric Code
+QBT231778,Superconducting,278.64,6.51,0.98852,Grid,Google,2025,10.2,Bosonic
+QBT839025,Spin Qubit,161.69,267.82,0.99669,Ring,IBM,2018,17.4,Bosonic
+QBT361602,Trapped Ion,132.79,178.79,0.97657,Heavy-Hex,Rigetti,2019,10.6,Steane Code
+QBT459835,Spin Qubit,81.54,23.16,0.95343,Grid,Quantinuum,2022,13.7,LDPC
+QBT593845,Photonic,118.15,247.62,0.96887,Heavy-Hex,IBM,2018,18.8,Color Code
+QBT800247,Topological,208.72,71.58,0.98727,Tree,Quantinuum,2019,15.8,Cat Qubit
+QBT441337,Photonic,293.07,282.22,0.96826,Heavy-Hex,IBM,2022,13.0,Cat Qubit
+QBT186371,Topological,444.35,173.95,0.96172,Ring,Google,2021,18.9,Repetition Code
+QBT545625,Photonic,475.6,60.61,0.98028,Heavy-Hex,Atom Computing,2022,18.5,None
+QBT840349,Spin Qubit,153.3,65.36,0.99345,Heavy-Hex,Quantinuum,2020,16.4,Bacon-Shor
+QBT816919,Topological,40.79,255.23,0.97304,Heavy-Hex,IBM,2026,14.3,Toric Code
+QBT155825,Spin Qubit,357.78,282.39,0.98376,Grid,Google,2021,13.2,Bosonic
+QBT578729,Neutral Atom,59.89,21.55,0.9596,All-to-All,PsiQuantum,2021,17.1,Color Code
+QBT153056,Neutral Atom,387.6,17.57,0.98142,Tree,Quantinuum,2019,11.9,Steane Code
+QBT218406,Spin Qubit,308.63,257.07,0.96764,Linear,PsiQuantum,2023,14.6,Cat Qubit
+QBT551818,Photonic,448.3,206.47,0.9989,Ring,Rigetti,2021,19.0,Color Code
+QBT775886,Superconducting,151.5,258.02,0.987,Grid,Microsoft,2022,12.2,Repetition Code
+QBT170504,Spin Qubit,50.09,190.26,0.96167,Ring,Rigetti,2021,16.1,Bacon-Shor
+QBT216837,Trapped Ion,149.77,129.42,0.985,All-to-All,Google,2025,15.9,LDPC
+QBT390437,Trapped Ion,242.34,108.53,0.96373,Tree,Atom Computing,2024,19.5,Bacon-Shor
+QBT521806,Superconducting,225.52,188.93,0.96147,Linear,Quantinuum,2020,12.5,Steane Code
+QBT331762,Neutral Atom,351.51,73.85,0.95282,Heavy-Hex,Quantinuum,2024,18.8,Bacon-Shor
+QBT221417,Photonic,410.68,246.77,0.97255,All-to-All,Google,2022,11.0,Surface Code
+QBT252698,Superconducting,377.62,230.6,0.97605,All-to-All,IonQ,2024,18.5,Bacon-Shor
+QBT296907,Superconducting,334.69,137.13,0.96348,Heavy-Hex,Quantinuum,2025,18.0,Bosonic
+QBT187464,Topological,328.47,50.03,0.98165,All-to-All,Microsoft,2026,19.1,Color Code
+QBT577249,Spin Qubit,234.96,64.37,0.9528,Grid,Microsoft,2018,10.5,Bosonic
+QBT839208,Photonic,471.76,156.3,0.99136,Tree,Atom Computing,2024,15.9,Steane Code
+QBT543684,Topological,116.75,10.99,0.96324,All-to-All,Microsoft,2025,17.9,Bosonic
+QBT685141,Spin Qubit,207.61,286.09,0.98402,Ring,IonQ,2026,15.1,Cat Qubit
+QBT618341,Neutral Atom,361.55,163.76,0.9944,Tree,Rigetti,2025,14.5,Steane Code
+QBT357142,Superconducting,157.43,151.45,0.98968,Grid,Rigetti,2020,12.6,Toric Code
+QBT935671,Superconducting,33.77,121.61,0.98156,Heavy-Hex,Rigetti,2023,11.8,LDPC
+QBT869760,Spin Qubit,350.61,266.25,0.9668,All-to-All,QuEra,2021,19.9,None
+QBT836297,Superconducting,52.55,208.44,0.95998,Ring,Microsoft,2019,14.3,None
+QBT224154,Neutral Atom,43.77,97.4,0.98367,Heavy-Hex,Atom Computing,2023,16.7,Bosonic
+QBT763092,Photonic,257.44,270.24,0.95548,Linear,QuEra,2025,19.0,Steane Code
+QBT701324,Spin Qubit,439.51,77.91,0.9542,Ring,Alice & Bob,2019,12.1,Steane Code
+QBT796171,Neutral Atom,286.75,220.97,0.97624,All-to-All,IonQ,2022,12.6,Bacon-Shor
+QBT379615,Spin Qubit,213.76,52.65,0.99135,Ring,Atom Computing,2021,11.4,Toric Code
+QBT864866,Photonic,467.63,171.17,0.98406,Heavy-Hex,IonQ,2020,14.0,None
+QBT490412,Spin Qubit,160.6,216.85,0.96217,All-to-All,Google,2022,15.5,Steane Code
+QBT237421,Photonic,18.87,149.21,0.95029,Ring,Google,2024,16.5,LDPC
+QBT529251,Topological,158.25,210.76,0.96206,All-to-All,IonQ,2019,19.1,Repetition Code
+QBT102596,Superconducting,92.78,109.0,0.97182,Heavy-Hex,Microsoft,2018,19.3,LDPC
+QBT740620,Topological,133.01,275.98,0.95762,Grid,Google,2023,13.6,Surface Code
+QBT780531,Superconducting,381.96,185.62,0.99436,Tree,Alice & Bob,2019,13.2,Toric Code
+QBT356122,Superconducting,492.65,273.29,0.95655,All-to-All,Rigetti,2022,11.6,None
+QBT212182,Neutral Atom,150.09,210.27,0.96898,Ring,QuEra,2022,11.2,Color Code
+QBT216131,Spin Qubit,21.73,80.31,0.97101,All-to-All,Google,2022,13.6,Bacon-Shor
+QBT692413,Photonic,384.45,114.82,0.97209,Grid,Google,2019,14.6,Color Code
+QBT796086,Photonic,297.07,106.49,0.99151,All-to-All,IBM,2026,10.8,Steane Code
+QBT599944,Trapped Ion,391.55,213.89,0.96744,Linear,Quantinuum,2019,10.7,LDPC
+QBT628460,Topological,144.08,149.4,0.9899,Grid,QuEra,2018,15.4,Bosonic
+QBT569987,Superconducting,28.95,194.26,0.97817,Tree,Rigetti,2022,15.1,Cat Qubit
+QBT210729,Photonic,136.34,64.91,0.97569,Linear,Rigetti,2026,10.8,Steane Code
+QBT706767,Trapped Ion,92.66,209.9,0.95159,All-to-All,IBM,2025,19.4,Bosonic
+QBT826808,Topological,236.87,51.33,0.95549,All-to-All,IonQ,2026,13.5,LDPC
+QBT294232,Neutral Atom,306.59,229.47,0.97046,Grid,PsiQuantum,2020,11.2,None
+QBT453775,Spin Qubit,289.14,136.96,0.96555,Tree,Rigetti,2026,13.4,Steane Code
+QBT693491,Neutral Atom,380.33,74.6,0.96661,Grid,IBM,2020,13.3,Bosonic
+QBT255252,Photonic,440.57,187.37,0.95089,Grid,Google,2021,12.7,Bacon-Shor
+QBT765259,Topological,109.85,153.7,0.99913,All-to-All,PsiQuantum,2021,15.9,None
+QBT891162,Trapped Ion,340.12,197.49,0.98758,Linear,IBM,2024,18.1,Repetition Code
+QBT688347,Trapped Ion,338.5,24.55,0.97632,Heavy-Hex,Alice & Bob,2018,12.2,Cat Qubit
+QBT908370,Neutral Atom,407.85,166.48,0.99888,Linear,PsiQuantum,2021,19.1,Color Code
+QBT756869,Photonic,142.19,271.22,0.97648,Heavy-Hex,IonQ,2026,11.6,Color Code
+QBT974323,Trapped Ion,290.37,266.66,0.98577,All-to-All,Alice & Bob,2022,13.6,Bosonic
+QBT896230,Trapped Ion,372.86,191.12,0.95282,All-to-All,Rigetti,2021,14.4,Repetition Code
+QBT667459,Superconducting,30.51,150.39,0.9504,Ring,IBM,2021,12.8,LDPC
+QBT772742,Neutral Atom,231.48,178.54,0.96638,Linear,Rigetti,2019,15.8,Bosonic
+QBT818659,Spin Qubit,110.11,107.45,0.99701,Grid,Rigetti,2018,18.5,Color Code
+QBT407889,Topological,441.77,277.43,0.98298,Grid,Google,2018,19.1,Bosonic
+QBT449015,Photonic,478.57,122.05,0.98058,Ring,Quantinuum,2018,16.9,Repetition Code
+QBT870946,Photonic,364.19,104.18,0.99419,Heavy-Hex,Atom Computing,2018,11.2,Toric Code
+QBT840066,Superconducting,351.58,247.48,0.95929,Tree,Quantinuum,2019,16.5,Steane Code
+QBT340547,Trapped Ion,215.52,68.38,0.95969,Tree,Atom Computing,2018,10.5,Bacon-Shor
+QBT431099,Photonic,434.74,220.96,0.97832,Grid,IBM,2026,14.3,Bacon-Shor
+QBT580965,Trapped Ion,39.37,163.72,0.96373,Linear,Microsoft,2024,20.0,None
+QBT223774,Topological,23.72,198.03,0.96426,Tree,IonQ,2019,11.4,Surface Code
+QBT550427,Photonic,11.94,249.93,0.97515,Tree,Quantinuum,2021,15.8,Toric Code
+QBT966025,Photonic,186.51,100.42,0.99626,Grid,IonQ,2022,15.4,Steane Code
+QBT121914,Spin Qubit,31.33,36.24,0.99711,Heavy-Hex,QuEra,2020,14.7,Bosonic
+QBT718831,Neutral Atom,181.86,56.77,0.95462,Grid,Rigetti,2020,12.2,Cat Qubit
+QBT928115,Spin Qubit,254.28,88.42,0.95891,Grid,Quantinuum,2019,13.0,Steane Code
+QBT982928,Superconducting,284.97,184.89,0.9923,Grid,Alice & Bob,2025,10.1,Cat Qubit
+QBT221662,Superconducting,113.9,287.32,0.97609,All-to-All,Alice & Bob,2022,15.2,None
+QBT845680,Neutral Atom,209.55,81.89,0.98938,Tree,Google,2020,12.3,Cat Qubit
+QBT149317,Photonic,190.2,258.23,0.99636,Tree,PsiQuantum,2023,16.6,Repetition Code
+QBT404505,Superconducting,100.93,286.02,0.97927,Tree,Microsoft,2018,12.7,Surface Code
+QBT197055,Photonic,199.86,191.01,0.97766,Ring,Microsoft,2019,18.2,Surface Code
+QBT125979,Trapped Ion,130.52,115.44,0.95376,Tree,Rigetti,2025,17.1,Color Code
+QBT628302,Topological,157.3,15.09,0.97446,Linear,IonQ,2026,11.2,LDPC
+QBT369992,Superconducting,399.31,185.96,0.95231,Ring,Quantinuum,2018,10.6,Cat Qubit
+QBT788711,Spin Qubit,350.03,266.87,0.97353,Heavy-Hex,Atom Computing,2026,13.2,Cat Qubit
+QBT622675,Trapped Ion,362.31,7.02,0.97841,All-to-All,PsiQuantum,2023,12.7,LDPC
+QBT447815,Photonic,104.39,8.51,0.95861,Ring,IBM,2018,17.6,LDPC
+QBT629561,Topological,408.92,220.68,0.9864,Ring,PsiQuantum,2023,12.2,Steane Code
+QBT314684,Neutral Atom,302.14,250.73,0.96714,Grid,IonQ,2021,19.9,Surface Code
+QBT578277,Trapped Ion,310.66,42.77,0.96874,Ring,PsiQuantum,2020,12.3,None
+QBT607233,Neutral Atom,272.74,74.44,0.98939,Linear,Alice & Bob,2021,13.6,Bosonic
+QBT673505,Trapped Ion,319.02,125.55,0.98641,Heavy-Hex,Quantinuum,2021,18.2,Bacon-Shor
+QBT966468,Trapped Ion,22.51,197.02,0.98782,Tree,Alice & Bob,2022,10.9,Surface Code
+QBT501220,Topological,49.26,249.82,0.97177,Linear,Microsoft,2022,18.1,Toric Code
+QBT666560,Topological,174.92,161.67,0.96483,Heavy-Hex,IonQ,2023,19.0,Toric Code
+QBT750209,Topological,70.19,234.25,0.97234,Heavy-Hex,Atom Computing,2018,18.6,Color Code
+QBT251509,Spin Qubit,75.72,205.27,0.99342,Grid,IonQ,2020,16.3,LDPC
+QBT739949,Neutral Atom,291.32,173.92,0.98543,Grid,IBM,2025,17.7,Bacon-Shor
+QBT984747,Spin Qubit,385.67,37.99,0.98067,Heavy-Hex,IBM,2024,12.6,Surface Code
+QBT958972,Photonic,274.27,242.14,0.95151,Linear,PsiQuantum,2026,14.2,Repetition Code
+QBT553780,Topological,352.31,83.07,0.95559,Tree,QuEra,2021,13.6,Bosonic
+QBT237250,Topological,287.23,21.12,0.99321,Linear,Atom Computing,2026,16.7,None
+QBT458201,Neutral Atom,86.97,82.65,0.9847,Ring,Quantinuum,2020,11.0,Steane Code
+QBT497161,Spin Qubit,487.35,174.36,0.9728,Ring,Rigetti,2024,16.4,Bosonic
+QBT336187,Trapped Ion,400.46,243.74,0.95971,Heavy-Hex,Google,2026,14.0,Cat Qubit
+QBT265266,Trapped Ion,342.24,124.57,0.9628,Tree,Atom Computing,2020,11.1,Bosonic
+QBT705786,Superconducting,318.34,208.65,0.97238,All-to-All,Microsoft,2018,10.1,None
+QBT976518,Spin Qubit,114.3,239.73,0.99711,Tree,QuEra,2019,11.6,Steane Code
+QBT877986,Trapped Ion,66.95,71.95,0.99731,Tree,IonQ,2020,13.0,Toric Code
+QBT115041,Superconducting,107.47,62.56,0.98241,Linear,Quantinuum,2019,18.1,Steane Code
+QBT480857,Neutral Atom,427.77,263.76,0.96293,Tree,QuEra,2022,15.2,Toric Code
+QBT870955,Neutral Atom,162.42,78.61,0.9543,Tree,PsiQuantum,2024,13.5,LDPC
+QBT269122,Superconducting,477.35,117.9,0.96104,Heavy-Hex,Google,2020,15.7,None
+QBT351415,Topological,264.64,9.22,0.97093,Grid,QuEra,2024,12.7,Toric Code
+QBT484877,Trapped Ion,411.77,46.42,0.98318,Linear,Quantinuum,2019,12.9,Bosonic
+QBT269820,Spin Qubit,108.77,178.65,0.97202,All-to-All,Rigetti,2024,15.1,Surface Code
+QBT966075,Superconducting,120.15,53.26,0.98789,Ring,Alice & Bob,2024,11.2,Steane Code
+QBT554588,Superconducting,369.53,206.32,0.98577,All-to-All,Google,2021,13.8,Bosonic
+QBT370620,Neutral Atom,467.24,162.31,0.95008,Linear,Quantinuum,2019,19.1,Bacon-Shor
+QBT562323,Spin Qubit,184.84,77.24,0.99552,All-to-All,Microsoft,2022,16.8,Steane Code
+QBT405789,Photonic,388.18,35.14,0.9646,Tree,IonQ,2022,16.0,Bacon-Shor
+QBT847590,Neutral Atom,89.73,218.05,0.98937,Heavy-Hex,Google,2020,15.9,LDPC
+QBT182326,Topological,264.75,119.99,0.96659,Linear,Alice & Bob,2018,18.7,Bacon-Shor
+QBT705336,Photonic,87.23,195.28,0.95052,Linear,QuEra,2026,13.9,None
+QBT663291,Trapped Ion,437.64,75.26,0.96063,Tree,PsiQuantum,2020,13.3,Steane Code
+QBT347772,Photonic,461.18,137.71,0.99288,All-to-All,Quantinuum,2022,15.0,LDPC
+QBT208693,Trapped Ion,284.07,124.01,0.96654,Tree,PsiQuantum,2026,19.2,Surface Code
+QBT320067,Spin Qubit,332.02,259.47,0.97302,Linear,IBM,2020,17.1,Bosonic
+QBT772620,Photonic,301.32,136.37,0.97397,Heavy-Hex,Quantinuum,2024,16.4,Color Code
+QBT798378,Photonic,242.83,105.28,0.98603,Linear,PsiQuantum,2022,19.0,Bosonic
+QBT727419,Photonic,327.7,297.55,0.98788,Linear,Microsoft,2023,11.0,None
+QBT158054,Trapped Ion,231.73,241.63,0.95551,Heavy-Hex,QuEra,2025,19.5,None
+QBT566123,Topological,66.89,115.9,0.97222,Heavy-Hex,Rigetti,2022,14.3,Toric Code
+QBT128994,Superconducting,182.44,293.17,0.99179,Grid,Google,2021,15.5,Surface Code
+QBT873583,Superconducting,90.02,111.33,0.96492,Grid,Rigetti,2025,19.3,Bosonic
+QBT938565,Superconducting,432.56,194.3,0.96757,Grid,Rigetti,2025,17.6,Surface Code
+QBT405923,Topological,107.14,149.8,0.97631,Heavy-Hex,Google,2018,13.0,Surface Code
+QBT791514,Topological,393.53,74.34,0.95461,Linear,Alice & Bob,2023,16.8,Cat Qubit
+QBT686304,Spin Qubit,96.26,57.48,0.97858,Ring,IBM,2019,17.9,Surface Code
+QBT204890,Spin Qubit,468.69,185.66,0.99956,Grid,Alice & Bob,2024,19.4,Cat Qubit
+QBT482268,Photonic,496.52,128.82,0.99359,All-to-All,QuEra,2018,15.9,Steane Code
+QBT441048,Topological,149.11,30.82,0.96216,Grid,Quantinuum,2022,14.6,Bosonic
+QBT691726,Topological,253.63,237.07,0.97061,Linear,Atom Computing,2022,10.7,Repetition Code
+QBT345239,Trapped Ion,286.72,113.56,0.95409,Heavy-Hex,IBM,2026,13.6,Repetition Code
+QBT799304,Photonic,410.2,171.05,0.99643,Grid,Quantinuum,2025,12.9,LDPC
+QBT809954,Photonic,440.57,265.5,0.97212,Heavy-Hex,Rigetti,2018,16.5,Steane Code
+QBT905166,Trapped Ion,98.46,63.41,0.97403,Ring,IBM,2026,10.7,None
+QBT488359,Photonic,441.97,259.86,0.97585,All-to-All,IonQ,2022,10.5,Repetition Code
+QBT907701,Spin Qubit,269.65,37.83,0.97818,Grid,Microsoft,2024,17.2,Bosonic
+QBT401582,Spin Qubit,24.49,238.89,0.98547,Ring,Atom Computing,2026,11.5,Bacon-Shor
+QBT336624,Trapped Ion,193.13,15.55,0.95928,All-to-All,QuEra,2019,18.2,Color Code
+QBT485193,Topological,45.16,14.36,0.9756,Tree,PsiQuantum,2019,15.4,Color Code
+QBT960125,Topological,120.43,177.48,0.97599,Tree,Microsoft,2020,12.2,Surface Code
+QBT944332,Spin Qubit,31.58,156.57,0.95643,Ring,IBM,2023,15.0,Steane Code
+QBT628230,Trapped Ion,186.37,283.89,0.95199,Ring,Alice & Bob,2020,10.9,Cat Qubit
+QBT767874,Spin Qubit,229.18,133.82,0.99918,Linear,Microsoft,2026,13.7,Bosonic
+QBT416501,Neutral Atom,297.75,93.74,0.98823,Linear,Rigetti,2023,11.7,Cat Qubit
+QBT775522,Neutral Atom,428.8,104.04,0.97058,Grid,Atom Computing,2022,14.5,Toric Code
+QBT328765,Photonic,286.17,31.41,0.98588,Heavy-Hex,IBM,2026,15.1,Cat Qubit
+QBT303858,Spin Qubit,126.99,249.83,0.96953,Tree,Google,2024,15.1,Repetition Code
+QBT882916,Spin Qubit,207.45,110.24,0.97088,All-to-All,Rigetti,2018,19.6,Bacon-Shor
+QBT892664,Topological,433.72,26.91,0.96505,Tree,Atom Computing,2025,12.3,Color Code
+QBT322330,Topological,495.31,23.89,0.97827,Ring,Atom Computing,2026,15.6,Repetition Code
+QBT950858,Photonic,397.07,229.6,0.95935,Ring,Microsoft,2024,11.3,Steane Code
+QBT541284,Trapped Ion,405.55,204.18,0.95397,Ring,IBM,2021,17.6,Bosonic
+QBT317125,Superconducting,408.19,136.96,0.95651,Heavy-Hex,PsiQuantum,2018,10.1,Bosonic
+QBT581989,Topological,356.61,193.45,0.96873,Linear,Alice & Bob,2020,14.5,Cat Qubit
+QBT474215,Superconducting,97.66,36.45,0.95682,Linear,Quantinuum,2019,12.9,Cat Qubit
+QBT817768,Spin Qubit,373.56,134.88,0.96096,Linear,Rigetti,2020,18.9,Color Code
+QBT155809,Photonic,467.4,138.27,0.95966,Heavy-Hex,Quantinuum,2019,16.7,Repetition Code
+QBT278502,Topological,273.47,241.12,0.97535,All-to-All,PsiQuantum,2022,17.1,Color Code
+QBT653946,Topological,483.24,249.99,0.96204,Heavy-Hex,Atom Computing,2025,15.5,LDPC
+QBT378393,Topological,355.21,162.16,0.98305,All-to-All,PsiQuantum,2021,18.2,Repetition Code
+QBT901658,Neutral Atom,408.12,47.15,0.97296,Tree,Google,2019,19.6,Toric Code
+QBT710946,Topological,272.66,277.06,0.99263,All-to-All,PsiQuantum,2019,15.3,Bosonic
+QBT676440,Superconducting,455.34,47.75,0.98895,Heavy-Hex,Atom Computing,2019,13.3,Cat Qubit
+QBT406014,Spin Qubit,36.16,59.61,0.97778,Linear,IonQ,2020,14.0,Bacon-Shor
+QBT930016,Spin Qubit,68.31,43.01,0.9713,Linear,Microsoft,2026,12.0,Cat Qubit
+QBT625936,Trapped Ion,249.06,274.67,0.99247,Linear,PsiQuantum,2026,18.2,Color Code
+QBT486353,Topological,428.36,94.43,0.96452,Heavy-Hex,Microsoft,2024,17.8,Color Code
+QBT101113,Neutral Atom,411.13,212.81,0.97839,Ring,Atom Computing,2018,10.3,Surface Code
+QBT191818,Photonic,71.13,119.35,0.99915,Heavy-Hex,PsiQuantum,2026,15.3,Color Code
+QBT926520,Photonic,204.37,98.97,0.95157,Heavy-Hex,Atom Computing,2018,11.3,Repetition Code
+QBT773495,Photonic,480.77,204.63,0.97623,Heavy-Hex,Google,2026,18.1,Repetition Code
+QBT545810,Superconducting,338.41,262.15,0.96143,Tree,QuEra,2022,13.4,Cat Qubit
+QBT896909,Spin Qubit,210.08,148.52,0.9953,Linear,IBM,2022,15.6,Repetition Code
+QBT192693,Photonic,157.06,187.39,0.99831,Heavy-Hex,Google,2024,19.2,Cat Qubit
+QBT694567,Superconducting,342.86,176.52,0.96855,Heavy-Hex,Atom Computing,2022,10.7,None
+QBT742629,Neutral Atom,178.23,100.41,0.97635,Tree,IonQ,2020,18.6,Bacon-Shor
+QBT881252,Neutral Atom,447.5,258.17,0.9869,Heavy-Hex,Microsoft,2020,13.8,Cat Qubit
+QBT927890,Superconducting,22.7,245.81,0.98093,Heavy-Hex,PsiQuantum,2022,10.2,Steane Code
+QBT505399,Topological,121.54,172.96,0.96066,Heavy-Hex,Quantinuum,2026,19.5,Color Code
+QBT570081,Superconducting,282.87,251.48,0.99918,Tree,QuEra,2022,14.2,Bacon-Shor
+QBT533000,Neutral Atom,54.46,277.74,0.96797,Linear,PsiQuantum,2020,12.4,Toric Code
+QBT958764,Neutral Atom,128.12,241.91,0.97203,Tree,Quantinuum,2024,13.0,Bosonic
+QBT136502,Spin Qubit,111.17,126.65,0.981,Tree,Atom Computing,2021,17.6,Surface Code
+QBT627316,Photonic,23.74,140.11,0.99344,Grid,IonQ,2025,19.5,Color Code
+QBT704068,Topological,358.18,39.73,0.97887,Heavy-Hex,QuEra,2025,12.5,Surface Code
+QBT656724,Superconducting,308.01,57.41,0.9754,All-to-All,Atom Computing,2024,15.4,Bacon-Shor
+QBT741046,Spin Qubit,405.3,30.91,0.99745,Heavy-Hex,Quantinuum,2022,16.8,Bacon-Shor
+QBT487764,Topological,216.28,18.25,0.96386,Grid,Alice & Bob,2018,17.0,Repetition Code
+QBT382380,Trapped Ion,156.49,280.87,0.98688,Ring,Atom Computing,2020,14.1,Steane Code
+QBT743167,Trapped Ion,297.58,144.07,0.9559,All-to-All,QuEra,2021,13.1,Surface Code
+QBT608498,Superconducting,382.07,216.74,0.98009,Ring,Rigetti,2020,17.4,Toric Code
+QBT219096,Topological,193.25,283.9,0.9559,Ring,IonQ,2018,11.3,Surface Code
+QBT753155,Topological,468.06,207.41,0.98361,All-to-All,QuEra,2020,15.5,None
+QBT781453,Neutral Atom,242.15,94.33,0.98082,All-to-All,QuEra,2025,10.0,Color Code
+QBT326017,Neutral Atom,24.9,238.74,0.95855,Ring,Quantinuum,2024,13.0,Steane Code
+QBT216720,Spin Qubit,41.79,164.12,0.99767,Tree,Google,2018,12.9,Repetition Code
+QBT324520,Trapped Ion,112.49,241.46,0.98112,Linear,Rigetti,2025,18.8,Surface Code
+QBT704990,Superconducting,460.25,263.7,0.98414,All-to-All,Atom Computing,2022,15.0,Steane Code
+QBT451128,Spin Qubit,96.78,274.91,0.98847,All-to-All,IBM,2022,10.5,Surface Code
+QBT790839,Photonic,296.34,127.59,0.97501,Tree,Quantinuum,2018,19.4,Steane Code
+QBT411155,Superconducting,377.32,103.73,0.97641,Ring,Atom Computing,2023,18.5,Bosonic
+QBT470892,Neutral Atom,408.01,146.03,0.99278,Ring,Quantinuum,2018,10.2,Bosonic
+QBT121821,Superconducting,32.81,295.04,0.99024,Linear,Microsoft,2025,17.8,None
+QBT288610,Spin Qubit,416.37,257.53,0.98372,Linear,Rigetti,2018,12.0,LDPC
+QBT782576,Photonic,171.46,135.21,0.96193,All-to-All,IonQ,2019,12.8,Color Code
+QBT355387,Spin Qubit,430.78,103.97,0.95172,Tree,Microsoft,2023,11.4,LDPC
+QBT497450,Neutral Atom,395.24,73.58,0.9763,Ring,IonQ,2022,17.2,Bosonic
+QBT946472,Trapped Ion,323.93,110.64,0.97281,Ring,Rigetti,2021,15.1,Color Code
+QBT251891,Photonic,232.01,145.42,0.9818,Tree,QuEra,2026,12.0,Surface Code
+QBT654549,Superconducting,365.76,154.16,0.96299,All-to-All,Alice & Bob,2021,12.1,Cat Qubit
+QBT186330,Neutral Atom,201.3,127.59,0.99236,Heavy-Hex,Quantinuum,2024,17.7,Repetition Code
+QBT150810,Neutral Atom,61.42,91.78,0.98449,Heavy-Hex,QuEra,2023,13.0,Repetition Code
+QBT472661,Spin Qubit,263.33,43.78,0.95816,Ring,Atom Computing,2022,12.5,Cat Qubit
+QBT489817,Topological,452.19,238.94,0.97233,Tree,QuEra,2020,12.9,Bosonic
+QBT654820,Superconducting,59.83,134.11,0.96797,Grid,PsiQuantum,2026,14.4,Repetition Code
+QBT242650,Neutral Atom,374.12,232.69,0.97691,Tree,Atom Computing,2020,18.4,Cat Qubit
+QBT954264,Topological,332.63,135.44,0.97834,Ring,IonQ,2021,12.6,Color Code
+QBT704535,Photonic,30.84,257.82,0.99131,All-to-All,Quantinuum,2020,12.7,Toric Code
+QBT493236,Topological,479.69,126.01,0.98304,Ring,IBM,2022,14.0,Bosonic
+QBT691450,Spin Qubit,41.88,247.41,0.97493,Linear,Google,2018,12.5,Bosonic
+QBT351262,Topological,98.84,57.99,0.95237,All-to-All,IonQ,2025,15.0,Cat Qubit
+QBT291840,Topological,287.89,99.54,0.96129,Tree,Alice & Bob,2021,19.3,None
+QBT779417,Topological,355.85,100.64,0.99213,Ring,Alice & Bob,2020,18.8,None
+QBT875506,Spin Qubit,269.4,125.59,0.95047,Heavy-Hex,Alice & Bob,2024,17.9,Toric Code
+QBT603736,Trapped Ion,131.18,242.04,0.98467,Ring,PsiQuantum,2023,12.8,Toric Code
+QBT482558,Superconducting,437.63,269.73,0.97308,Grid,QuEra,2019,16.0,Surface Code
+QBT777061,Spin Qubit,406.41,213.45,0.98144,Linear,Alice & Bob,2020,14.8,Bosonic
+QBT241619,Photonic,106.75,263.94,0.97587,Ring,QuEra,2025,17.2,Bosonic
+QBT133670,Spin Qubit,453.92,164.08,0.99724,Tree,Microsoft,2024,12.6,LDPC
+QBT142147,Superconducting,210.17,258.71,0.99308,All-to-All,QuEra,2024,11.4,Toric Code
+QBT673430,Spin Qubit,347.18,9.19,0.95912,Ring,PsiQuantum,2025,16.2,Cat Qubit
+QBT155368,Neutral Atom,165.65,219.67,0.96211,Heavy-Hex,Alice & Bob,2022,13.7,Surface Code
+QBT618194,Spin Qubit,326.72,15.51,0.97472,All-to-All,Google,2023,16.7,Surface Code
+QBT546861,Superconducting,282.81,235.99,0.98508,All-to-All,Alice & Bob,2020,18.0,Bacon-Shor
+QBT906821,Topological,412.48,206.65,0.99761,Ring,Alice & Bob,2019,13.5,None
+QBT826348,Neutral Atom,213.6,56.64,0.991,Ring,QuEra,2024,17.7,Bosonic
+QBT919234,Photonic,83.07,89.17,0.99715,Linear,QuEra,2018,16.0,LDPC
+QBT890216,Spin Qubit,200.12,282.64,0.95958,Linear,Google,2020,17.4,Bosonic
+QBT558197,Topological,175.95,124.22,0.97702,Ring,Atom Computing,2024,11.5,Repetition Code
+QBT717501,Topological,324.2,56.46,0.95066,Grid,Alice & Bob,2022,10.4,LDPC
+QBT702727,Trapped Ion,371.2,204.67,0.95105,Tree,Rigetti,2018,12.1,Cat Qubit
+QBT107688,Neutral Atom,53.73,201.07,0.99659,Tree,IBM,2021,12.6,Color Code
+QBT608662,Superconducting,131.75,288.51,0.99603,Ring,Alice & Bob,2024,16.5,Steane Code
+QBT422733,Topological,491.42,257.05,0.96193,Ring,Microsoft,2020,12.1,Color Code
+QBT366417,Spin Qubit,67.38,20.85,0.95161,All-to-All,Alice & Bob,2019,10.6,Repetition Code
+QBT760922,Topological,124.83,275.2,0.99507,Linear,Microsoft,2026,10.8,Cat Qubit
+QBT236019,Photonic,335.19,7.67,0.97526,Tree,Rigetti,2023,17.1,Steane Code
+QBT794932,Spin Qubit,304.81,10.86,0.99638,Grid,QuEra,2018,18.2,Toric Code
+QBT826948,Photonic,357.44,166.21,0.9827,Grid,Microsoft,2019,12.1,Surface Code
+QBT431688,Topological,96.45,291.57,0.97221,Grid,Alice & Bob,2018,14.3,LDPC
+QBT156916,Photonic,428.89,251.41,0.96895,All-to-All,Quantinuum,2023,19.3,LDPC
+QBT409311,Superconducting,389.24,298.01,0.98979,Tree,Microsoft,2023,18.7,Cat Qubit
+QBT479495,Topological,332.58,113.81,0.97621,All-to-All,Alice & Bob,2020,14.6,Bacon-Shor
+QBT619968,Photonic,372.69,264.96,0.97457,Grid,Microsoft,2019,12.6,Bacon-Shor
+QBT711461,Superconducting,329.9,183.13,0.9946,Tree,Alice & Bob,2022,13.1,Toric Code
+QBT100302,Superconducting,474.14,160.2,0.97147,Grid,QuEra,2021,12.3,Toric Code
+QBT369001,Neutral Atom,270.31,178.1,0.97385,Grid,QuEra,2018,10.9,Steane Code
+QBT658590,Neutral Atom,56.82,180.79,0.98074,Ring,PsiQuantum,2020,13.5,Cat Qubit
+QBT927525,Superconducting,89.66,262.4,0.97899,Heavy-Hex,Atom Computing,2023,16.2,Color Code
+QBT220572,Neutral Atom,147.92,44.39,0.99821,Grid,Atom Computing,2022,16.0,Surface Code
+QBT768134,Topological,416.96,156.07,0.96736,Ring,Rigetti,2021,14.0,Repetition Code
+QBT202410,Spin Qubit,354.71,91.47,0.9926,All-to-All,Google,2024,16.9,Bosonic
+QBT720539,Neutral Atom,310.14,248.78,0.96377,Ring,PsiQuantum,2023,18.9,Color Code
+QBT309174,Superconducting,492.88,103.07,0.97967,Heavy-Hex,Atom Computing,2021,11.7,Cat Qubit
+QBT225469,Neutral Atom,37.71,83.08,0.98492,All-to-All,Atom Computing,2024,15.8,Bacon-Shor
+QBT248830,Photonic,56.27,246.76,0.98054,Tree,PsiQuantum,2025,15.1,Bacon-Shor
+QBT519929,Trapped Ion,76.83,164.18,0.97031,Grid,PsiQuantum,2025,12.5,Color Code
+QBT513784,Topological,475.41,60.47,0.98773,Tree,Atom Computing,2024,13.8,Bacon-Shor
+QBT518748,Spin Qubit,23.84,217.41,0.95073,Tree,QuEra,2022,15.9,Bacon-Shor
+QBT240206,Trapped Ion,420.87,148.06,0.99477,All-to-All,Atom Computing,2023,18.0,Toric Code
+QBT429178,Superconducting,309.49,126.57,0.97115,Heavy-Hex,Atom Computing,2021,18.2,None
+QBT477642,Photonic,69.17,294.25,0.97304,All-to-All,Quantinuum,2022,13.5,LDPC
+QBT573200,Trapped Ion,344.52,32.68,0.98912,Grid,IonQ,2019,15.3,LDPC
+QBT547834,Trapped Ion,351.13,159.95,0.97153,Grid,Google,2026,17.2,Toric Code
+QBT146934,Superconducting,43.56,151.73,0.99389,Heavy-Hex,IonQ,2020,19.4,Steane Code
+QBT137365,Spin Qubit,297.3,89.79,0.95405,Linear,IBM,2025,11.2,Toric Code
+QBT170661,Neutral Atom,448.43,50.34,0.97772,Heavy-Hex,Rigetti,2020,13.0,Cat Qubit
+QBT932712,Topological,304.98,93.65,0.98167,Grid,Quantinuum,2024,10.1,Repetition Code
+QBT614476,Neutral Atom,165.82,220.57,0.99035,Heavy-Hex,Microsoft,2024,11.5,Steane Code
+QBT883210,Neutral Atom,316.28,136.8,0.98136,All-to-All,Google,2021,13.2,Bacon-Shor
+QBT980048,Photonic,228.51,23.72,0.9592,Heavy-Hex,Alice & Bob,2024,11.4,LDPC
+QBT598974,Trapped Ion,439.25,271.56,0.97457,Heavy-Hex,Atom Computing,2025,17.7,Cat Qubit
+QBT394741,Neutral Atom,149.6,127.4,0.96498,All-to-All,IonQ,2023,13.0,None
+QBT669304,Trapped Ion,271.66,180.64,0.97196,Heavy-Hex,PsiQuantum,2025,15.5,Cat Qubit
+QBT556311,Trapped Ion,386.04,73.36,0.95549,Linear,Rigetti,2026,12.2,LDPC
+QBT464450,Superconducting,476.92,100.15,0.9931,Ring,Quantinuum,2020,13.1,Color Code
+QBT693233,Trapped Ion,256.97,224.02,0.98961,All-to-All,Rigetti,2021,18.3,Repetition Code
+QBT152260,Superconducting,294.14,43.25,0.98392,All-to-All,IBM,2026,15.7,Color Code
+QBT693940,Trapped Ion,66.51,248.37,0.96414,Linear,IonQ,2022,18.0,Steane Code
+QBT988927,Topological,398.25,118.29,0.95533,Tree,IBM,2019,12.5,Surface Code
+QBT826755,Neutral Atom,233.71,128.5,0.98541,All-to-All,Quantinuum,2026,15.3,Bacon-Shor
+QBT832106,Spin Qubit,281.65,175.33,0.959,Tree,IBM,2023,19.7,LDPC
+QBT452938,Spin Qubit,360.06,91.66,0.97538,Linear,Microsoft,2019,14.7,Cat Qubit
+QBT366925,Neutral Atom,196.89,205.67,0.9544,Tree,Quantinuum,2025,16.9,Cat Qubit
+QBT913103,Neutral Atom,254.99,158.39,0.98697,Heavy-Hex,Alice & Bob,2021,16.7,Repetition Code
+QBT319061,Spin Qubit,27.13,198.51,0.9577,Grid,Google,2024,17.1,Steane Code
+QBT276805,Spin Qubit,268.46,8.68,0.95515,Heavy-Hex,IonQ,2021,15.9,Toric Code
+QBT546760,Trapped Ion,155.68,78.65,0.96401,Linear,Google,2026,19.8,Cat Qubit
+QBT870791,Neutral Atom,353.96,198.18,0.95087,All-to-All,Quantinuum,2022,14.5,Steane Code
+QBT804970,Trapped Ion,159.24,27.2,0.96233,Tree,Google,2026,15.8,Steane Code
+QBT759858,Topological,288.11,174.06,0.95572,All-to-All,QuEra,2022,10.4,Cat Qubit
+QBT235904,Trapped Ion,32.99,211.32,0.97678,All-to-All,Google,2023,16.7,Repetition Code
+QBT489924,Spin Qubit,225.05,236.44,0.98289,Linear,Alice & Bob,2020,13.4,LDPC
+QBT431748,Spin Qubit,475.48,43.56,0.99943,Tree,Microsoft,2018,15.6,Toric Code
+QBT181414,Neutral Atom,97.83,151.02,0.95776,Linear,Google,2023,17.3,None
+QBT389516,Trapped Ion,215.72,188.71,0.972,Tree,Microsoft,2026,10.1,Bosonic
+QBT841382,Neutral Atom,414.25,258.32,0.9817,Tree,PsiQuantum,2020,12.2,LDPC
+QBT664036,Superconducting,438.91,172.71,0.99965,Linear,QuEra,2023,10.8,Toric Code
+QBT264609,Neutral Atom,366.57,5.89,0.95622,Tree,IBM,2019,13.0,Toric Code
+QBT110207,Photonic,108.58,11.22,0.97058,Heavy-Hex,IBM,2025,11.8,Toric Code
+QBT489125,Superconducting,112.01,79.72,0.99896,Heavy-Hex,PsiQuantum,2019,18.2,Bosonic
+QBT801756,Spin Qubit,132.06,255.1,0.96757,Ring,Atom Computing,2021,12.6,Surface Code
+QBT152885,Topological,233.64,229.62,0.97007,Tree,Alice & Bob,2025,12.7,Steane Code
+QBT649474,Neutral Atom,454.68,275.36,0.96352,Tree,QuEra,2025,14.1,Toric Code
+QBT380337,Photonic,123.33,230.13,0.97844,Tree,Google,2021,13.6,LDPC
+QBT203699,Trapped Ion,281.3,262.11,0.96559,Heavy-Hex,PsiQuantum,2021,17.8,None
+QBT472018,Topological,297.88,203.95,0.99205,Heavy-Hex,QuEra,2022,17.6,Surface Code
+QBT762357,Photonic,491.12,24.23,0.97046,All-to-All,Rigetti,2024,18.7,None
+QBT317159,Neutral Atom,244.85,239.19,0.99125,Tree,Microsoft,2026,18.8,Cat Qubit
+QBT262584,Superconducting,105.29,38.23,0.97782,Grid,IonQ,2021,12.0,Bacon-Shor
+QBT906964,Trapped Ion,492.03,292.76,0.9948,Tree,IBM,2020,14.8,None
+QBT373645,Trapped Ion,472.93,25.79,0.97211,All-to-All,Quantinuum,2025,11.5,Color Code
+QBT699321,Trapped Ion,232.54,280.92,0.95843,Grid,Microsoft,2018,12.4,Toric Code
+QBT706993,Photonic,203.01,84.01,0.96029,All-to-All,IonQ,2022,12.1,Bosonic
+QBT562347,Trapped Ion,248.55,237.78,0.95428,Ring,Atom Computing,2022,11.1,Steane Code
+QBT563594,Topological,384.25,263.97,0.9986,All-to-All,Atom Computing,2020,15.0,Color Code
+QBT111256,Photonic,494.23,293.17,0.99466,Grid,QuEra,2021,18.7,Steane Code
+QBT822320,Neutral Atom,402.09,33.0,0.96386,All-to-All,Microsoft,2026,17.9,Cat Qubit
+QBT178920,Spin Qubit,479.64,10.39,0.9739,Tree,Alice & Bob,2018,10.6,Color Code
+QBT865819,Trapped Ion,328.92,46.13,0.96504,Grid,Google,2026,11.9,Steane Code
+QBT802953,Neutral Atom,356.01,290.1,0.98265,All-to-All,Alice & Bob,2023,16.0,None
+QBT645849,Photonic,476.93,11.07,0.95489,Heavy-Hex,Atom Computing,2026,14.9,Bacon-Shor
+QBT122390,Superconducting,416.02,268.19,0.98369,Tree,PsiQuantum,2024,15.2,LDPC
+QBT253357,Topological,477.08,75.48,0.97707,Tree,IBM,2019,19.4,Toric Code
+QBT148627,Photonic,185.78,241.98,0.95545,Linear,Atom Computing,2023,18.1,Repetition Code
+QBT158742,Trapped Ion,103.4,168.97,0.99208,Ring,Rigetti,2022,19.6,None
+QBT147847,Superconducting,295.11,205.15,0.97183,Grid,Rigetti,2023,19.8,Bacon-Shor
+QBT243241,Trapped Ion,372.52,115.75,0.96418,Grid,IonQ,2020,19.9,Bacon-Shor
+QBT471703,Superconducting,12.1,248.82,0.99867,Heavy-Hex,PsiQuantum,2023,19.6,Toric Code
+QBT743149,Trapped Ion,75.51,115.77,0.96074,All-to-All,Microsoft,2025,18.9,Steane Code
+QBT697834,Trapped Ion,212.86,17.31,0.9951,Ring,Alice & Bob,2025,11.5,Surface Code
+QBT123156,Spin Qubit,13.75,208.63,0.95953,Heavy-Hex,Rigetti,2024,11.6,LDPC
+QBT675155,Photonic,281.13,248.39,0.95834,Heavy-Hex,Rigetti,2024,11.1,None
+QBT834988,Photonic,490.23,280.82,0.98684,All-to-All,Quantinuum,2025,11.9,Steane Code
+QBT966912,Photonic,345.77,214.01,0.9591,All-to-All,QuEra,2021,14.5,Bacon-Shor
+QBT419020,Topological,354.05,81.34,0.95259,Ring,IonQ,2021,16.7,Cat Qubit
+QBT663921,Trapped Ion,356.81,96.04,0.98187,Heavy-Hex,Quantinuum,2026,14.3,Steane Code
+QBT683106,Photonic,94.79,182.32,0.97688,All-to-All,QuEra,2022,13.8,Repetition Code
+QBT208566,Spin Qubit,424.6,265.21,0.98968,Linear,Rigetti,2021,19.5,Surface Code
+QBT427679,Neutral Atom,423.34,77.58,0.9865,Tree,Google,2018,18.3,Bacon-Shor
+QBT168833,Superconducting,305.0,246.96,0.99607,Linear,Rigetti,2025,12.4,Surface Code
+QBT678422,Neutral Atom,419.73,295.45,0.98044,Tree,Quantinuum,2023,19.1,LDPC
+QBT143065,Trapped Ion,288.08,71.17,0.96931,Tree,QuEra,2019,13.7,Bosonic
+QBT667796,Superconducting,97.8,38.28,0.97599,Tree,Rigetti,2019,12.8,Steane Code
+QBT362842,Superconducting,368.2,82.47,0.99902,All-to-All,Alice & Bob,2019,10.4,Toric Code
+QBT430358,Neutral Atom,338.79,29.16,0.95222,All-to-All,Rigetti,2026,17.8,Toric Code
+QBT169723,Neutral Atom,383.7,100.98,0.98814,Heavy-Hex,Microsoft,2021,11.3,Color Code
+QBT554634,Topological,143.46,256.11,0.9708,Heavy-Hex,Google,2018,11.1,None
+QBT811713,Superconducting,282.07,41.52,0.98275,Linear,Quantinuum,2020,11.6,Cat Qubit
+QBT392602,Spin Qubit,384.13,67.2,0.99824,All-to-All,QuEra,2018,14.6,LDPC
+QBT557968,Topological,154.02,114.2,0.97288,Tree,Quantinuum,2018,17.4,Steane Code
+QBT793259,Topological,27.69,297.75,0.97094,All-to-All,Microsoft,2020,18.4,Bacon-Shor
+QBT837601,Photonic,124.29,180.8,0.99037,Ring,Google,2026,13.4,Repetition Code
+QBT812905,Spin Qubit,317.68,120.74,0.97006,Heavy-Hex,Rigetti,2025,16.9,Bacon-Shor
+QBT362535,Topological,138.06,256.35,0.96937,Grid,Quantinuum,2026,17.1,Surface Code
+QBT955332,Spin Qubit,165.85,188.76,0.97104,All-to-All,IonQ,2020,16.4,Steane Code
+QBT980566,Photonic,306.25,193.35,0.96714,Heavy-Hex,QuEra,2018,18.8,Repetition Code
+QBT753480,Spin Qubit,275.65,197.02,0.95906,All-to-All,Microsoft,2025,15.5,Bacon-Shor
+QBT407269,Superconducting,323.0,95.29,0.9659,All-to-All,Microsoft,2019,13.1,Surface Code
+QBT189931,Neutral Atom,130.73,100.72,0.95881,Ring,Quantinuum,2026,17.8,Cat Qubit
+QBT627512,Superconducting,445.47,279.79,0.95003,Heavy-Hex,Google,2023,12.1,Bacon-Shor
+QBT475758,Spin Qubit,282.75,299.4,0.96928,Ring,Alice & Bob,2021,15.4,Steane Code
+QBT991815,Topological,136.66,283.85,0.99121,Tree,Alice & Bob,2022,15.5,Cat Qubit
+QBT669999,Topological,457.56,18.43,0.9538,Heavy-Hex,Google,2019,13.6,None
+QBT226975,Topological,171.29,79.8,0.96761,Heavy-Hex,IBM,2021,18.9,Toric Code
+QBT188627,Neutral Atom,228.03,235.31,0.95581,Heavy-Hex,Atom Computing,2025,17.5,None
+QBT511160,Neutral Atom,342.66,231.96,0.97967,Grid,QuEra,2020,18.4,Surface Code
+QBT214257,Spin Qubit,66.5,242.19,0.99913,Heavy-Hex,Google,2018,17.2,None
+QBT727358,Superconducting,293.47,132.01,0.97167,Linear,IBM,2018,19.2,Bosonic
+QBT887215,Photonic,162.79,277.19,0.96796,All-to-All,Rigetti,2019,11.7,Bosonic
+QBT547458,Topological,265.73,174.74,0.98558,Grid,Google,2026,10.3,Cat Qubit
+QBT582080,Neutral Atom,67.87,104.14,0.95889,Heavy-Hex,Alice & Bob,2025,19.8,Bosonic
+QBT801714,Photonic,499.01,156.24,0.96219,Ring,Alice & Bob,2021,10.4,Bacon-Shor
+QBT676482,Photonic,188.6,161.93,0.95918,Linear,IBM,2022,19.2,Bacon-Shor
+QBT587813,Superconducting,106.45,266.48,0.99033,All-to-All,Microsoft,2019,18.5,Bosonic
+QBT218461,Photonic,102.29,234.3,0.98029,Tree,QuEra,2025,19.5,Bacon-Shor
+QBT414607,Trapped Ion,480.96,227.51,0.96416,All-to-All,Microsoft,2022,13.9,Bosonic
+QBT679259,Topological,57.32,100.64,0.98342,Linear,Alice & Bob,2022,12.9,Bacon-Shor
+QBT533624,Spin Qubit,214.23,62.52,0.99582,Tree,IonQ,2026,17.2,Color Code
+QBT902710,Spin Qubit,185.96,109.85,0.97945,Tree,QuEra,2022,15.7,Surface Code
+QBT273613,Superconducting,52.32,281.13,0.98431,Grid,Quantinuum,2019,11.1,Color Code
+QBT899100,Spin Qubit,80.82,145.39,0.9826,Heavy-Hex,Rigetti,2020,17.7,Color Code
+QBT893542,Spin Qubit,374.85,140.84,0.95198,All-to-All,IonQ,2024,11.8,None
+QBT133180,Trapped Ion,206.48,117.02,0.95838,Linear,QuEra,2020,17.2,Bacon-Shor
+QBT490664,Trapped Ion,490.24,48.82,0.95012,All-to-All,Microsoft,2018,15.0,Repetition Code
+QBT565146,Topological,311.62,39.89,0.98822,Tree,Google,2022,15.5,Surface Code
+QBT460262,Neutral Atom,407.59,236.97,0.98822,Linear,Rigetti,2018,11.6,Cat Qubit
+QBT617452,Topological,69.3,268.32,0.96827,Ring,Quantinuum,2025,14.3,LDPC
+QBT559734,Neutral Atom,413.88,110.38,0.99302,Ring,PsiQuantum,2022,12.9,Bacon-Shor
+QBT584777,Neutral Atom,391.17,83.65,0.96924,Linear,Google,2022,10.6,Steane Code
+QBT483437,Superconducting,327.8,145.66,0.98465,Grid,Atom Computing,2023,12.2,Bacon-Shor
+QBT470030,Superconducting,338.3,83.8,0.97998,Ring,Microsoft,2023,13.9,Surface Code
+QBT598768,Spin Qubit,169.16,107.33,0.96547,Linear,Quantinuum,2021,13.8,Bosonic
+QBT983778,Photonic,340.68,158.9,0.96957,All-to-All,IBM,2023,12.4,Bacon-Shor
+QBT966278,Neutral Atom,333.9,190.27,0.95105,All-to-All,Rigetti,2022,18.9,Toric Code
+QBT413282,Spin Qubit,396.95,146.3,0.97059,Linear,Microsoft,2020,10.4,Color Code
+QBT225575,Photonic,484.41,158.72,0.99119,Heavy-Hex,IBM,2019,18.0,None
+QBT789281,Spin Qubit,158.62,181.19,0.99759,Heavy-Hex,Microsoft,2022,11.9,None
+QBT945517,Trapped Ion,454.56,97.82,0.98194,Linear,IonQ,2024,18.1,Bosonic
+QBT396315,Spin Qubit,66.32,19.91,0.95749,All-to-All,Quantinuum,2026,17.8,LDPC
+QBT953752,Neutral Atom,172.15,139.99,0.95179,Grid,QuEra,2022,17.8,Steane Code
+QBT342302,Neutral Atom,162.34,243.33,0.9707,Ring,Alice & Bob,2021,14.1,Color Code
+QBT921074,Trapped Ion,400.43,91.91,0.95505,Grid,Alice & Bob,2023,20.0,Toric Code
+QBT755468,Neutral Atom,23.99,154.67,0.97012,All-to-All,Alice & Bob,2026,16.8,Steane Code
+QBT719037,Superconducting,207.09,68.71,0.97266,All-to-All,Google,2024,16.0,Color Code
+QBT230369,Photonic,253.19,222.3,0.97519,Grid,Atom Computing,2022,13.1,Surface Code
+QBT346564,Trapped Ion,83.14,103.68,0.99027,Heavy-Hex,IBM,2019,17.3,Bacon-Shor
+QBT270560,Photonic,146.84,277.25,0.9567,Ring,IBM,2019,15.0,Bacon-Shor
+QBT507172,Photonic,372.85,171.5,0.96274,Grid,Google,2021,16.0,Cat Qubit
+QBT282937,Neutral Atom,79.26,262.38,0.98013,Grid,Atom Computing,2019,10.8,Steane Code
+QBT962204,Superconducting,386.35,121.93,0.98548,Linear,IBM,2020,17.1,Bacon-Shor
+QBT197753,Trapped Ion,30.31,79.52,0.97403,Ring,PsiQuantum,2020,10.9,Repetition Code
+QBT570737,Trapped Ion,263.16,190.8,0.97288,All-to-All,Google,2023,11.4,Repetition Code
+QBT951073,Topological,270.09,184.34,0.99385,Heavy-Hex,PsiQuantum,2019,10.4,Bacon-Shor
+QBT216503,Spin Qubit,497.69,87.74,0.96218,Heavy-Hex,Alice & Bob,2021,12.3,LDPC
+QBT928662,Trapped Ion,269.65,34.47,0.9793,Ring,Microsoft,2024,11.5,LDPC
+QBT280896,Spin Qubit,102.2,17.25,0.97212,Heavy-Hex,QuEra,2024,14.0,Bosonic
+QBT199266,Photonic,149.06,251.36,0.97917,Heavy-Hex,IBM,2022,14.5,None
+QBT894749,Spin Qubit,454.9,221.05,0.99049,Grid,IonQ,2018,17.4,Steane Code
+QBT704460,Neutral Atom,30.32,229.85,0.96076,Tree,PsiQuantum,2022,13.6,Toric Code
+QBT288737,Spin Qubit,217.15,209.26,0.98157,Tree,IonQ,2018,17.9,LDPC
+QBT130989,Neutral Atom,171.24,220.04,0.98334,Tree,IBM,2026,13.5,Steane Code
+QBT476052,Spin Qubit,163.22,196.4,0.95072,Linear,QuEra,2022,12.3,Repetition Code
+QBT184079,Spin Qubit,439.28,129.56,0.9811,Linear,PsiQuantum,2021,16.5,Bacon-Shor
+QBT299205,Photonic,393.09,235.04,0.97206,Linear,Rigetti,2019,16.7,Cat Qubit
+QBT108723,Spin Qubit,499.94,150.31,0.99549,All-to-All,Alice & Bob,2025,18.4,Bacon-Shor
+QBT197641,Neutral Atom,223.55,66.72,0.98066,Linear,PsiQuantum,2023,15.8,None
+QBT357821,Superconducting,457.16,131.99,0.95706,All-to-All,Quantinuum,2026,15.8,Surface Code
+QBT579949,Neutral Atom,154.33,179.55,0.97798,Heavy-Hex,Google,2021,16.7,Steane Code
+QBT528535,Trapped Ion,461.88,180.04,0.97738,Heavy-Hex,Microsoft,2022,17.0,Steane Code
+QBT418813,Topological,125.64,53.82,0.95329,Linear,Microsoft,2022,15.4,Surface Code
+QBT178800,Spin Qubit,457.69,190.87,0.96578,Ring,PsiQuantum,2025,12.7,Steane Code
+QBT216614,Neutral Atom,427.2,199.78,0.96487,All-to-All,Microsoft,2021,10.7,Steane Code
+QBT962731,Superconducting,97.15,263.88,0.98059,Heavy-Hex,Rigetti,2024,10.9,LDPC
+QBT979840,Photonic,497.69,282.3,0.95684,Ring,QuEra,2020,15.3,Bacon-Shor
+QBT396982,Trapped Ion,32.02,16.21,0.96309,All-to-All,Microsoft,2026,15.6,Cat Qubit
+QBT771137,Trapped Ion,257.27,35.69,0.97799,Tree,PsiQuantum,2025,16.2,Toric Code
+QBT169077,Photonic,266.06,71.99,0.98203,All-to-All,Google,2023,11.8,Surface Code
+QBT823353,Spin Qubit,235.17,230.88,0.97717,Ring,IonQ,2026,12.8,Color Code
+QBT258976,Spin Qubit,400.88,106.72,0.98328,Heavy-Hex,Quantinuum,2018,15.2,Bacon-Shor
+QBT984866,Neutral Atom,262.28,187.37,0.97484,Tree,IonQ,2025,19.5,Bosonic
+QBT422397,Spin Qubit,285.07,221.9,0.98681,Heavy-Hex,Alice & Bob,2023,10.7,Bacon-Shor
+QBT658171,Topological,442.29,195.57,0.97994,Grid,Atom Computing,2022,11.7,Steane Code
+QBT745223,Spin Qubit,385.5,169.48,0.98605,Heavy-Hex,IonQ,2026,11.2,Bosonic
+QBT551701,Photonic,429.92,97.33,0.99078,Ring,Microsoft,2018,11.7,Steane Code
+QBT655657,Trapped Ion,481.96,63.1,0.96729,Heavy-Hex,PsiQuantum,2021,17.1,Cat Qubit
+QBT986337,Photonic,352.74,116.64,0.98016,Heavy-Hex,QuEra,2019,17.6,Color Code
+QBT783372,Photonic,202.35,119.6,0.97527,Grid,Rigetti,2025,15.7,Repetition Code
+QBT279024,Neutral Atom,81.48,89.25,0.95584,All-to-All,IonQ,2020,17.8,Cat Qubit
+QBT236827,Photonic,262.64,89.94,0.97352,Ring,Google,2018,11.7,Bacon-Shor
+QBT917209,Spin Qubit,30.5,255.77,0.95452,Tree,Quantinuum,2018,14.8,Cat Qubit
+QBT916672,Topological,364.74,24.09,0.96462,Tree,Atom Computing,2022,15.7,Surface Code
+QBT537815,Trapped Ion,72.99,266.45,0.97339,Linear,IonQ,2019,18.8,Bacon-Shor
+QBT388971,Neutral Atom,448.82,97.85,0.96494,Ring,Atom Computing,2025,15.9,Toric Code
+QBT468507,Photonic,483.53,278.59,0.98748,Tree,QuEra,2024,14.9,Cat Qubit
+QBT296580,Superconducting,38.56,172.76,0.95946,All-to-All,IBM,2022,17.6,Bacon-Shor
+QBT800688,Topological,55.23,86.51,0.98059,Ring,IBM,2022,13.7,Bacon-Shor
+QBT221497,Spin Qubit,459.88,189.34,0.99592,Linear,Rigetti,2024,18.3,Repetition Code
+QBT753094,Spin Qubit,430.05,110.28,0.99537,Linear,IBM,2022,11.6,Surface Code
+QBT430338,Superconducting,288.15,279.31,0.99675,Heavy-Hex,Rigetti,2022,14.4,Bacon-Shor
+QBT738603,Trapped Ion,230.52,194.38,0.9766,Grid,QuEra,2021,17.5,Color Code
+QBT947960,Superconducting,385.55,263.92,0.95858,All-to-All,Rigetti,2026,17.2,Toric Code
+QBT781414,Superconducting,116.99,252.34,0.99274,All-to-All,Atom Computing,2018,12.9,Bosonic
+QBT296315,Photonic,147.52,166.09,0.99782,Linear,IonQ,2024,13.1,Repetition Code
+QBT913042,Photonic,255.03,283.96,0.96897,Heavy-Hex,Alice & Bob,2020,18.9,Bosonic
+QBT841492,Superconducting,78.03,103.33,0.97303,Grid,IBM,2023,11.5,Surface Code
+QBT912178,Topological,227.83,294.22,0.95706,All-to-All,Atom Computing,2024,14.8,Cat Qubit
+QBT434841,Photonic,425.24,248.64,0.97348,Grid,Google,2024,18.4,Cat Qubit
+QBT879318,Spin Qubit,401.45,65.41,0.96777,Ring,Quantinuum,2024,14.6,Bacon-Shor
+QBT131786,Topological,379.86,150.27,0.99061,All-to-All,IonQ,2018,16.7,LDPC
+QBT722691,Spin Qubit,355.07,17.34,0.9796,Ring,IonQ,2026,15.6,Bosonic
+QBT426201,Topological,139.1,186.08,0.99964,Heavy-Hex,Quantinuum,2022,18.7,Steane Code
+QBT492804,Topological,381.3,221.19,0.99138,Heavy-Hex,Alice & Bob,2018,13.9,Steane Code
+QBT925600,Neutral Atom,326.66,28.34,0.97331,Tree,Microsoft,2021,11.6,Surface Code
+QBT574979,Topological,31.18,168.16,0.97083,Grid,Atom Computing,2020,17.6,Repetition Code
+QBT391731,Topological,497.28,281.71,0.98735,Tree,Quantinuum,2020,19.4,Surface Code
+QBT293558,Superconducting,334.45,196.97,0.96158,Heavy-Hex,Quantinuum,2024,15.2,None
+QBT108468,Neutral Atom,185.69,273.3,0.96531,Heavy-Hex,Quantinuum,2025,12.6,Cat Qubit
+QBT402738,Superconducting,125.93,136.34,0.97923,All-to-All,IonQ,2019,16.2,LDPC
+QBT807460,Trapped Ion,291.5,17.26,0.98194,Tree,Atom Computing,2019,14.2,Toric Code
+QBT410995,Spin Qubit,196.99,60.39,0.96508,Heavy-Hex,Rigetti,2026,16.7,Bacon-Shor
+QBT327778,Topological,466.91,53.8,0.98579,Linear,QuEra,2026,18.3,Toric Code
+QBT317570,Trapped Ion,454.31,84.7,0.97698,Grid,Quantinuum,2018,13.2,Repetition Code
+QBT921371,Trapped Ion,267.35,265.71,0.95625,Tree,Google,2026,16.7,Color Code
+QBT693253,Photonic,152.0,82.98,0.99375,Tree,Google,2019,15.6,Color Code
+QBT463766,Topological,114.32,160.07,0.99957,Grid,Rigetti,2020,14.2,LDPC
+QBT218598,Spin Qubit,318.1,187.76,0.98596,Grid,QuEra,2026,10.7,Cat Qubit
+QBT493867,Spin Qubit,402.47,41.89,0.97626,Heavy-Hex,IonQ,2026,17.1,LDPC
+QBT756888,Topological,42.5,195.7,0.98864,Tree,IBM,2023,13.3,Repetition Code
+QBT283081,Spin Qubit,384.22,56.91,0.97955,Grid,Rigetti,2026,19.8,None
+QBT546346,Topological,412.01,97.69,0.95959,Heavy-Hex,QuEra,2020,19.9,Bacon-Shor
+QBT115039,Photonic,146.75,94.4,0.98377,Tree,Microsoft,2018,17.5,Cat Qubit
+QBT527511,Superconducting,185.63,294.23,0.96353,Heavy-Hex,Alice & Bob,2022,17.2,Cat Qubit
+QBT878495,Topological,362.81,201.0,0.97135,Heavy-Hex,QuEra,2024,10.7,Steane Code
+QBT461002,Neutral Atom,15.31,168.11,0.95077,Tree,Google,2026,14.7,Cat Qubit
+QBT325723,Photonic,387.84,229.1,0.99951,Heavy-Hex,Rigetti,2024,19.2,Surface Code
+QBT790740,Trapped Ion,426.3,62.56,0.98815,Tree,Atom Computing,2018,17.4,Color Code
+QBT459353,Spin Qubit,334.84,161.88,0.95441,All-to-All,Google,2026,15.5,Bosonic
+QBT590266,Trapped Ion,146.17,202.07,0.95767,Heavy-Hex,IonQ,2022,13.2,Color Code
+QBT262319,Trapped Ion,431.59,61.25,0.99388,Heavy-Hex,Microsoft,2021,13.2,Toric Code
+QBT181054,Neutral Atom,205.86,215.16,0.95443,All-to-All,QuEra,2022,13.9,Surface Code
+QBT735735,Trapped Ion,35.94,280.15,0.96695,All-to-All,Google,2024,16.9,Color Code
+QBT217980,Neutral Atom,447.08,145.6,0.99846,Heavy-Hex,PsiQuantum,2025,13.0,Cat Qubit
+QBT541489,Photonic,273.34,106.53,0.98336,Linear,Atom Computing,2024,14.5,Bosonic
+QBT825527,Topological,152.57,95.59,0.99898,Ring,Google,2021,12.9,Steane Code
+QBT705657,Topological,425.05,25.94,0.96669,Heavy-Hex,PsiQuantum,2019,18.2,Cat Qubit
+QBT999141,Spin Qubit,166.09,276.81,0.98064,Linear,IonQ,2019,18.1,LDPC
+QBT168320,Superconducting,173.44,7.29,0.95809,Ring,Rigetti,2018,15.8,Cat Qubit
+QBT243324,Topological,398.92,168.89,0.9805,All-to-All,PsiQuantum,2025,11.9,Bacon-Shor
+QBT630068,Trapped Ion,260.37,116.99,0.97709,Grid,IonQ,2022,11.4,Bosonic
+QBT233152,Neutral Atom,216.16,106.52,0.99009,Grid,QuEra,2019,12.2,Steane Code
+QBT779305,Neutral Atom,21.91,10.97,0.9793,Grid,Alice & Bob,2020,18.6,Surface Code
+QBT405025,Topological,78.14,11.22,0.9791,Linear,IBM,2019,17.2,Color Code
+QBT999691,Photonic,472.52,261.34,0.95644,All-to-All,Google,2023,12.9,Color Code
+QBT642431,Neutral Atom,43.62,125.59,0.96811,All-to-All,Alice & Bob,2024,19.0,Repetition Code
+QBT534819,Neutral Atom,211.73,267.18,0.97651,Ring,Microsoft,2023,15.9,None
+QBT794797,Trapped Ion,46.55,269.49,0.98008,All-to-All,PsiQuantum,2021,14.5,None
+QBT912192,Superconducting,64.72,205.12,0.97055,Linear,PsiQuantum,2023,18.1,Toric Code
+QBT978514,Superconducting,82.0,40.37,0.96514,Linear,QuEra,2018,12.3,Bosonic
+QBT338942,Superconducting,490.41,117.25,0.96222,Grid,IBM,2024,17.1,Bacon-Shor
+QBT345543,Photonic,124.58,158.73,0.97809,Ring,IonQ,2024,11.7,None
+QBT986087,Spin Qubit,434.78,11.82,0.96158,Tree,PsiQuantum,2026,16.1,Repetition Code
+QBT550841,Spin Qubit,397.08,166.19,0.9577,Linear,Atom Computing,2025,17.0,Toric Code
+QBT501923,Superconducting,298.51,70.36,0.973,Ring,Atom Computing,2018,17.5,LDPC
+QBT499235,Trapped Ion,10.03,30.11,0.98565,All-to-All,PsiQuantum,2026,18.6,Bacon-Shor
+QBT705785,Topological,174.08,71.02,0.97648,All-to-All,PsiQuantum,2026,13.5,Surface Code
+QBT549290,Neutral Atom,283.52,30.99,0.95648,Grid,QuEra,2020,13.8,Bosonic
+QBT832539,Neutral Atom,478.6,11.61,0.9821,Grid,Google,2018,16.0,Repetition Code
+QBT456014,Trapped Ion,80.24,227.41,0.95401,Heavy-Hex,PsiQuantum,2026,12.2,Color Code
+QBT422626,Photonic,35.87,47.27,0.99667,Ring,QuEra,2019,19.4,None
+QBT661199,Spin Qubit,110.19,63.21,0.98489,Grid,IBM,2019,12.6,Color Code
+QBT688307,Photonic,337.24,12.29,0.99228,Ring,Microsoft,2026,12.5,None
+QBT439133,Topological,56.63,266.32,0.96551,All-to-All,IonQ,2021,12.5,Repetition Code
+QBT615895,Superconducting,42.13,70.76,0.95855,Ring,Microsoft,2021,11.5,Bosonic
+QBT623168,Neutral Atom,134.74,178.51,0.97469,Tree,Google,2022,13.7,Toric Code
+QBT977918,Topological,18.84,218.94,0.98339,Grid,Google,2024,19.4,Bacon-Shor
+QBT879071,Topological,216.75,230.96,0.98193,All-to-All,Google,2022,17.4,Toric Code
+QBT272956,Superconducting,222.65,68.36,0.99962,Heavy-Hex,PsiQuantum,2019,19.1,Surface Code
+QBT861241,Spin Qubit,126.53,23.42,0.99033,Tree,Quantinuum,2018,18.3,Toric Code
+QBT522025,Photonic,138.21,217.45,0.99466,Linear,QuEra,2024,15.7,Repetition Code
+QBT635525,Photonic,353.71,282.53,0.97092,Ring,IonQ,2019,12.5,LDPC
+QBT311627,Spin Qubit,477.84,238.48,0.98346,Linear,PsiQuantum,2018,15.3,Bacon-Shor
+QBT702522,Trapped Ion,481.84,39.29,0.97116,Tree,IBM,2025,18.6,Repetition Code
+QBT527101,Superconducting,37.58,231.02,0.95887,Linear,QuEra,2025,14.0,Steane Code
+QBT390378,Superconducting,339.86,102.74,0.96072,Linear,Atom Computing,2020,11.0,Bacon-Shor
+QBT170288,Spin Qubit,335.19,270.58,0.99479,Tree,IonQ,2018,13.4,Bosonic
+QBT383306,Neutral Atom,340.84,151.52,0.97491,Ring,Atom Computing,2026,13.9,None
+QBT947570,Spin Qubit,81.59,224.04,0.95072,Ring,PsiQuantum,2019,17.5,Steane Code
+QBT634644,Spin Qubit,140.19,60.6,0.99497,All-to-All,Microsoft,2018,18.5,Bacon-Shor
+QBT338174,Trapped Ion,492.55,208.05,0.95424,Ring,QuEra,2021,19.2,Color Code
+QBT244521,Spin Qubit,193.45,114.94,0.98643,Tree,Microsoft,2023,13.5,Toric Code
+QBT167005,Trapped Ion,242.37,92.53,0.98718,Tree,QuEra,2022,12.6,Steane Code
+QBT947521,Neutral Atom,119.53,113.04,0.96446,Grid,Rigetti,2020,11.7,Color Code
+QBT117150,Spin Qubit,489.73,122.49,0.9633,Linear,PsiQuantum,2025,10.5,Bosonic
+QBT958680,Photonic,151.66,216.79,0.9877,Grid,QuEra,2023,15.5,Toric Code
+QBT385087,Superconducting,89.95,79.36,0.99686,All-to-All,Alice & Bob,2026,13.1,Toric Code
+QBT816469,Photonic,483.22,107.0,0.96943,All-to-All,Quantinuum,2025,18.5,Cat Qubit
+QBT282308,Photonic,488.06,211.18,0.97162,All-to-All,Atom Computing,2021,19.5,LDPC
+QBT217205,Photonic,248.17,89.1,0.96741,All-to-All,Atom Computing,2025,18.0,Color Code
+QBT396788,Spin Qubit,273.2,19.35,0.95181,Linear,Microsoft,2024,14.9,Color Code
+QBT166945,Superconducting,192.22,62.49,0.95455,Heavy-Hex,Microsoft,2019,11.0,Bosonic
+QBT817107,Neutral Atom,208.0,114.98,0.95744,Tree,IBM,2026,18.4,Color Code
+QBT996516,Trapped Ion,481.92,33.6,0.98293,All-to-All,QuEra,2022,12.4,LDPC
+QBT685942,Neutral Atom,216.09,212.4,0.99956,Tree,PsiQuantum,2019,13.8,Toric Code
+QBT872404,Spin Qubit,480.07,141.43,0.97974,Grid,IBM,2021,12.8,Cat Qubit
+QBT202209,Topological,27.78,274.3,0.9806,Grid,Microsoft,2024,15.9,None
+QBT945740,Photonic,60.38,191.15,0.98257,Ring,Rigetti,2024,10.4,LDPC
+QBT558551,Photonic,332.86,6.33,0.97683,Heavy-Hex,QuEra,2020,14.7,Steane Code
+QBT773811,Spin Qubit,152.31,285.51,0.98662,Heavy-Hex,QuEra,2018,13.9,Steane Code
+QBT423462,Neutral Atom,31.13,183.78,0.99675,Heavy-Hex,Microsoft,2026,13.7,Repetition Code
+QBT460216,Superconducting,312.46,95.41,0.96049,Ring,Alice & Bob,2024,17.7,Toric Code
+QBT163815,Superconducting,423.22,36.4,0.98246,All-to-All,IonQ,2019,16.3,Surface Code
+QBT851258,Superconducting,420.69,116.95,0.99007,Tree,IonQ,2022,12.8,Toric Code
+QBT610483,Photonic,284.16,119.53,0.95096,Grid,PsiQuantum,2026,19.8,LDPC
+QBT311590,Superconducting,171.35,100.34,0.96301,Grid,Rigetti,2021,14.3,Bosonic
+QBT256604,Photonic,121.49,246.62,0.99054,Ring,IBM,2024,15.2,LDPC
+QBT248518,Superconducting,23.38,70.64,0.9861,Ring,PsiQuantum,2024,16.3,Cat Qubit
+QBT559482,Superconducting,212.17,83.19,0.99127,Linear,IonQ,2021,11.7,Steane Code
+QBT531199,Spin Qubit,254.01,274.39,0.96239,Linear,Google,2022,17.6,LDPC
+QBT391015,Photonic,151.81,111.56,0.98722,All-to-All,Rigetti,2022,20.0,Bosonic
+QBT871884,Spin Qubit,44.56,28.19,0.99881,All-to-All,Microsoft,2025,15.6,Surface Code
